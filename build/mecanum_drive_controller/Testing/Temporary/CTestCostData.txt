@@ -1,0 +1,8 @@
+cppcheck 2 0.0523733
+lint_cmake 1 0
+uncrustify 0 0
+xmllint 0 0
+---
+lint_cmake
+uncrustify
+xmllint

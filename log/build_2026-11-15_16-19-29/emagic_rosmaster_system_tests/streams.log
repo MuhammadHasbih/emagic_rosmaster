@@ -1,0 +1,21 @@
+[0.012s] Invoking command in '/home/hasbih/emagic_rosmaster/build/emagic_rosmaster_system_tests': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests -DCMAKE_INSTALL_PREFIX=/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_system_tests
+[0.056s] -- The C compiler identification is GNU 13.3.0
+[0.098s] -- The CXX compiler identification is GNU 13.3.0
+[0.110s] -- Detecting C compiler ABI info
+[0.176s] -- Detecting C compiler ABI info - done
+[0.181s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.181s] -- Detecting C compile features
+[0.181s] -- Detecting C compile features - done
+[0.188s] -- Detecting CXX compiler ABI info
+[0.266s] -- Detecting CXX compiler ABI info - done
+[0.271s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.272s] -- Detecting CXX compile features
+[0.272s] -- Detecting CXX compile features - done
+[0.274s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.378s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.454s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.531s] -- Added test 'lint_cmake' to check CMake code style
+[0.532s] -- Added test 'xmllint' to check XML markup files
+[0.533s] -- Configuring done (0.5s)
+[0.536s] -- Generating done (0.0s)
+[0.537s] -- Build files have been written to: /home/hasbih/emagic_rosmaster/build/emagic_rosmaster_system_tests

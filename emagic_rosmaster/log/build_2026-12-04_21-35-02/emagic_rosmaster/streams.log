@@ -1,0 +1,20 @@
+[0.011s] Invoking command in '/home/hasbih/emagic_rosmaster/emagic_rosmaster/build/emagic_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/emagic_rosmaster/build/emagic_rosmaster -- -j16 -l16
+[0.049s] Invoked command in '/home/hasbih/emagic_rosmaster/emagic_rosmaster/build/emagic_rosmaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/emagic_rosmaster/build/emagic_rosmaster -- -j16 -l16
+[0.060s] Invoking command in '/home/hasbih/emagic_rosmaster/emagic_rosmaster/build/emagic_rosmaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hasbih/emagic_rosmaster/emagic_rosmaster/build/emagic_rosmaster
+[0.066s] -- Install configuration: ""
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/ament_index/resource_index/package_run_dependencies/emagic_rosmaster
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/ament_index/resource_index/parent_prefix_path/emagic_rosmaster
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/environment/ament_prefix_path.sh
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/environment/ament_prefix_path.dsv
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/environment/path.sh
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/environment/path.dsv
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/local_setup.bash
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/local_setup.sh
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/local_setup.zsh
+[0.067s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/local_setup.dsv
+[0.067s] -- Installing: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/package.dsv
+[0.068s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/ament_index/resource_index/packages/emagic_rosmaster
+[0.068s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/cmake/emagic_rosmasterConfig.cmake
+[0.068s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/cmake/emagic_rosmasterConfig-version.cmake
+[0.068s] -- Up-to-date: /home/hasbih/emagic_rosmaster/emagic_rosmaster/install/emagic_rosmaster/share/emagic_rosmaster/package.xml
+[0.069s] Invoked command in '/home/hasbih/emagic_rosmaster/emagic_rosmaster/build/emagic_rosmaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hasbih/emagic_rosmaster/emagic_rosmaster/build/emagic_rosmaster

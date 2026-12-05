@@ -1,0 +1,21 @@
+[0.011s] Invoking command in '/home/hasbih/emagic_rosmaster/build/emagic_rosmaster_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hasbih/emagic_rosmaster/emagic_rosmaster_gazebo -DCMAKE_INSTALL_PREFIX=/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_gazebo
+[0.048s] -- The C compiler identification is GNU 13.3.0
+[0.089s] -- The CXX compiler identification is GNU 13.3.0
+[0.101s] -- Detecting C compiler ABI info
+[0.167s] -- Detecting C compiler ABI info - done
+[0.172s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.172s] -- Detecting C compile features
+[0.172s] -- Detecting C compile features - done
+[0.178s] -- Detecting CXX compiler ABI info
+[0.250s] -- Detecting CXX compiler ABI info - done
+[0.255s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.255s] -- Detecting CXX compile features
+[0.255s] -- Detecting CXX compile features - done
+[0.258s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.357s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.429s] [31mCMake Error at CMakeLists.txt:10 (ind_package):
+[0.429s]   Unknown CMake command "ind_package".
+[0.430s] 
+[0.430s] [0m
+[0.430s] -- Configuring incomplete, errors occurred!
+[0.433s] Invoked command in '/home/hasbih/emagic_rosmaster/build/emagic_rosmaster_gazebo' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hasbih/emagic_rosmaster/emagic_rosmaster_gazebo -DCMAKE_INSTALL_PREFIX=/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_gazebo

@@ -1,0 +1,8 @@
+source;share/emagic_rosmaster_bringup/hook/cmake_prefix_path.ps1
+source;share/emagic_rosmaster_bringup/hook/cmake_prefix_path.dsv
+source;share/emagic_rosmaster_bringup/hook/cmake_prefix_path.sh
+source;share/emagic_rosmaster_bringup/local_setup.bash
+source;share/emagic_rosmaster_bringup/local_setup.dsv
+source;share/emagic_rosmaster_bringup/local_setup.ps1
+source;share/emagic_rosmaster_bringup/local_setup.sh
+source;share/emagic_rosmaster_bringup/local_setup.zsh

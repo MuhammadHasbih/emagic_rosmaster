@@ -1,0 +1,131 @@
+[0.009s] Invoking command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller -- -j16 -l16
+[0.032s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.185s] -- Found controller_interface: 4.48.1 (/opt/ros/jazzy/share/controller_interface/cmake)
+[0.207s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.212s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.219s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.227s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.348s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.370s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.371s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.381s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.388s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.401s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.408s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.418s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.514s] -- Found generate_parameter_library: 0.7.6 (/opt/ros/jazzy/share/generate_parameter_library/cmake)
+[0.515s] -- Found tcb_span: 1.3.2 (/opt/ros/jazzy/share/tcb_span/cmake)
+[0.516s] -- Found parameter_traits: 0.7.6 (/opt/ros/jazzy/share/parameter_traits/cmake)
+[0.519s] -- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.536s] -- Found tf2: 0.36.23 (/opt/ros/jazzy/share/tf2/cmake)
+[0.538s] -- Found tf2_msgs: 0.36.23 (/opt/ros/jazzy/share/tf2_msgs/cmake)
+[0.556s] -- Found ament_cmake_gmock: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_gmock/cmake)
+[0.557s] -- Found controller_manager: 4.48.1 (/opt/ros/jazzy/share/controller_manager/cmake)
+[0.607s] -- Found ros2_control_test_assets: 4.48.1 (/opt/ros/jazzy/share/ros2_control_test_assets/cmake)
+[0.670s] -- Configuring done (0.6s)
+[0.706s] -- Generating done (0.0s)
+[0.710s] -- Build files have been written to: /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller
+[0.752s] [ 33%] Built target mecanum_drive_controller_parameters
+[0.780s] [ 50%] Building CXX object CMakeFiles/mecanum_drive_controller.dir/src/mecanum_drive_controller.cpp.o
+[0.789s] [ 66%] Building CXX object CMakeFiles/mecanum_drive_controller.dir/src/speed_limiter.cpp.o
+[1.204s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:40:1: error: ‘SpeedLimiter’ does not name a type
+[1.204s]    40 | SpeedLimiter::SpeedLimiter(
+[1.204s]       | ^~~~~~~~~~~~
+[1.205s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:118:8: error: ‘SpeedLimiter’ has not been declared
+[1.205s]   118 | double SpeedLimiter::limit(double & v, double v0, double v1, double dt)
+[1.205s]       |        ^~~~~~~~~~~~
+[1.206s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp: In function ‘double mecanum_drive_controller::limit(double&, double, double, double)’:
+[1.206s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:124:3: error: ‘limit_jerk’ was not declared in this scope
+[1.206s]   124 |   limit_jerk(v, v0, v1, dt);
+[1.206s]       |   ^~~~~~~~~~
+[1.209s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:125:3: error: ‘limit_acceleration’ was not declared in this scope
+[1.209s]   125 |   limit_acceleration(v, v0, dt);
+[1.209s]       |   ^~~~~~~~~~~~~~~~~~
+[1.211s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:126:3: error: ‘limit_velocity’ was not declared in this scope; did you mean ‘original_velocity’?
+[1.211s]   126 |   limit_velocity(v);
+[1.211s]       |   ^~~~~~~~~~~~~~
+[1.211s]       |   original_velocity
+[1.211s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp: At global scope:
+[1.211s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:139:8: error: ‘SpeedLimiter’ has not been declared
+[1.211s]   139 | double SpeedLimiter::limit_velocity(double & v)
+[1.211s]       |        ^~~~~~~~~~~~
+[1.213s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp: In function ‘double mecanum_drive_controller::limit_velocity(double&)’:
+[1.213s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:145:7: error: ‘has_velocity_limits_’ was not declared in this scope
+[1.213s]   145 |   if (has_velocity_limits_)
+[1.213s]       |       ^~~~~~~~~~~~~~~~~~~~
+[1.214s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:147:23: error: ‘min_velocity_’ was not declared in this scope; did you mean ‘limit_velocity’?
+[1.214s]   147 |     v = std::clamp(v, min_velocity_, max_velocity_);
+[1.215s]       |                       ^~~~~~~~~~~~~
+[1.215s]       |                       limit_velocity
+[1.216s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:147:38: error: ‘max_velocity_’ was not declared in this scope
+[1.216s]   147 |     v = std::clamp(v, min_velocity_, max_velocity_);
+[1.216s]       |                                      ^~~~~~~~~~~~~
+[1.216s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp: At global scope:
+[1.216s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:162:8: error: ‘SpeedLimiter’ has not been declared
+[1.216s]   162 | double SpeedLimiter::limit_acceleration(double & v, double v0, double dt)
+[1.216s]       |        ^~~~~~~~~~~~
+[1.218s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp: In function ‘double mecanum_drive_controller::limit_acceleration(double&, double, double)’:
+[1.218s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:167:7: error: ‘has_acceleration_limits_’ was not declared in this scope
+[1.218s]   167 |   if (has_acceleration_limits_)
+[1.218s]       |       ^~~~~~~~~~~~~~~~~~~~~~~~
+[1.220s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:170:27: error: ‘min_acceleration_’ was not declared in this scope; did you mean ‘limit_acceleration’?
+[1.220s]   170 |     const double dv_min = min_acceleration_ * dt;  // Min velocity change
+[1.220s]       |                           ^~~~~~~~~~~~~~~~~
+[1.220s]       |                           limit_acceleration
+[1.222s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:171:27: error: ‘max_acceleration_’ was not declared in this scope; did you mean ‘limit_acceleration’?
+[1.222s]   171 |     const double dv_max = max_acceleration_ * dt;  // Max velocity change
+[1.222s]       |                           ^~~~~~~~~~~~~~~~~
+[1.222s]       |                           limit_acceleration
+[1.223s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp: At global scope:
+[1.223s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:193:8: error: ‘SpeedLimiter’ has not been declared
+[1.223s]   193 | double SpeedLimiter::limit_jerk(double & v, double v0, double v1, double dt)
+[1.223s]       |        ^~~~~~~~~~~~
+[1.225s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp: In function ‘double mecanum_drive_controller::limit_jerk(double&, double, double, double)’:
+[1.225s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:198:7: error: ‘has_jerk_limits_’ was not declared in this scope
+[1.225s]   198 |   if (has_jerk_limits_)
+[1.225s]       |       ^~~~~~~~~~~~~~~~
+[1.227s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:206:27: error: ‘min_jerk_’ was not declared in this scope
+[1.227s]   206 |     const double da_min = min_jerk_ * dt2;  // Min acceleration change
+[1.227s]       |                           ^~~~~~~~~
+[1.228s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:207:27: error: ‘max_jerk_’ was not declared in this scope
+[1.228s]   207 |     const double da_max = max_jerk_ * dt2;  // Max acceleration change
+[1.228s]       |                           ^~~~~~~~~
+[1.281s] gmake[2]: *** [CMakeFiles/mecanum_drive_controller.dir/build.make:104: CMakeFiles/mecanum_drive_controller.dir/src/speed_limiter.cpp.o] Error 1
+[1.281s] gmake[2]: *** Waiting for unfinished jobs....
+[2.866s] In file included from /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp:42:
+[2.867s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller.hpp:233:3: error: ‘SpeedLimiter’ does not name a type
+[2.867s]   233 |   SpeedLimiter limiter_linear_x_;    // Limits forward/backward speed
+[2.867s]       |   ^~~~~~~~~~~~
+[2.868s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller.hpp:234:3: error: ‘SpeedLimiter’ does not name a type
+[2.868s]   234 |   SpeedLimiter limiter_linear_y_;    // Limits left/right speed
+[2.868s]       |   ^~~~~~~~~~~~
+[2.869s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller.hpp:235:3: error: ‘SpeedLimiter’ does not name a type
+[2.869s]   235 |   SpeedLimiter limiter_angular_;     // Limits rotational speed
+[2.869s]       |   ^~~~~~~~~~~~
+[2.897s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp: In member function ‘virtual controller_interface::return_type mecanum_drive_controller::MecanumDriveController::update(const rclcpp::Time&, const rclcpp::Duration&)’:
+[2.897s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp:278:3: error: ‘limiter_linear_x_’ was not declared in this scope
+[2.898s]   278 |   limiter_linear_x_.limit(
+[2.898s]       |   ^~~~~~~~~~~~~~~~~
+[2.904s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp:280:3: error: ‘limiter_linear_y_’ was not declared in this scope
+[2.904s]   280 |   limiter_linear_y_.limit(
+[2.904s]       |   ^~~~~~~~~~~~~~~~~
+[2.910s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp:282:3: error: ‘limiter_angular_’ was not declared in this scope
+[2.910s]   282 |   limiter_angular_.limit(
+[2.910s]       |   ^~~~~~~~~~~~~~~~
+[2.920s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp: In member function ‘virtual controller_interface::CallbackReturn mecanum_drive_controller::MecanumDriveController::on_configure(const rclcpp_lifecycle::State&)’:
+[2.920s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp:393:3: error: ‘limiter_linear_x_’ was not declared in this scope
+[2.920s]   393 |   limiter_linear_x_ = SpeedLimiter(
+[2.920s]       |   ^~~~~~~~~~~~~~~~~
+[2.926s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp:393:23: error: ‘SpeedLimiter’ was not declared in this scope
+[2.926s]   393 |   limiter_linear_x_ = SpeedLimiter(
+[2.926s]       |                       ^~~~~~~~~~~~
+[2.932s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp:399:3: error: ‘limiter_linear_y_’ was not declared in this scope
+[2.932s]   399 |   limiter_linear_y_ = SpeedLimiter(
+[2.933s]       |   ^~~~~~~~~~~~~~~~~
+[2.938s] /home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/mecanum_drive_controller.cpp:405:3: error: ‘limiter_angular_’ was not declared in this scope
+[2.938s]   405 |   limiter_angular_ = SpeedLimiter(
+[2.939s]       |   ^~~~~~~~~~~~~~~~
+[5.021s] gmake[2]: *** [CMakeFiles/mecanum_drive_controller.dir/build.make:76: CMakeFiles/mecanum_drive_controller.dir/src/mecanum_drive_controller.cpp.o] Error 1
+[5.021s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/mecanum_drive_controller.dir/all] Error 2
+[5.022s] gmake: *** [Makefile:146: all] Error 2
+[5.025s] Invoked command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller -- -j16 -l16

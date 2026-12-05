@@ -1,0 +1,94 @@
+<?xml version="1.0"?> <!-- Mendefinisikan versi standar dokumen XML -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro"> <!-- Tag utama deskripsi robot ROS dengan namespace Xacro agar bisa memakai variabel & makro -->
+
+  <!-- === DEKLARASI VARIABEL / KONSTANTA (PROPERTIES) === -->
+  <xacro:property name="wheel_radius" value="0.034" />     <!-- Jari-jari roda dalam meter (3,25 cm) -->
+  <xacro:property name="wheel_separation" value="0.37" />  <!-- Jarak antara roda kiri dan roda kanan (16,9 cm) -->
+  <xacro:property name="wheel_width" value="0.028" />     <!-- Ketebalan/lebar roda dalam meter (3,04 cm) -->
+  <xacro:property name="wheel_mass" value="0.030" />          <!-- Massa satu roda dalam kilogram (9,1 kg) -->
+  <xacro:property name="wheel_xoff" value="0.01" />         <!-- Jarak offset posisi roda terhadap sumbu X dari pusat robot (8 cm) -->
+  <xacro:property name="wheel_yoff" value="-0.01" />        <!-- Jarak offset tambahan posisi roda terhadap sumbu Y (-1 cm) -->
+
+  <!-- === DEFINISI MAKRO INERSIA BOLA (HELPER MACRO) === -->
+  <!-- Makro tambahan untuk menghitung inersia komponen berbentuk bola (misal: caster wheel / lidar kubah) -->
+  <xacro:macro name="caster_wheel" params="mass radius *origin">
+    <inertial>
+      <xacro:insert_block name="origin"/>
+      <mass value="${mass}" />
+      <inertia ixx="${(2.0/5.0) * mass * (radius*radius)}" ixy="0.0" ixz="0.0"
+               iyy="${(2.0/5.0) * mass * (radius*radius)}" iyz="0.0"
+               izz="${(2.0/5.0) * mass * (radius*radius)}" />
+    </inertial>
+  </xacro:macro>
+
+  <!-- === DEFINISI MAKRO (TEMPLATE) RODA === -->
+  <!-- Makro ini berfungsi seperti fungsi pemrograman agar tidak perlu menulis ulang kode untuk 4 roda berbeda -->
+  <xacro:macro name="wheel" params="prefix side x_reflect y_reflect">
+
+    <!-- 1. LINK: Mendefinisikan fisik, tampilan, dan properti inersia roda -->
+    <link name="${prefix}${side}_wheel_link"> <!-- Nama unik link roda (misal: front_left_wheel_link) -->
+      
+      <!-- Bagian Visual (Apa yang terlihat di layar simulasi/RViz) -->
+      <visual>
+        <origin xyz="0 0 0" rpy="${pi/2} 0 0"/> <!-- Posisi pusat dan rotasi 90 derajat (pi/2) pada sumbu Roll agar roda berdiri tegak -->
+        <geometry>
+          <!-- Memanggil file model 3D (.STL) sesuai sisi (kiri/kanan) dari folder package robot -->
+          <mesh filename="file://$(find emagic_rosmaster_description)/meshes/rosmaster_x3/visual/wheel.stl"/>
+        </geometry>
+        <material name="dark_gray"> <!-- Memberikan nama warna abu-abu gelap -->
+          <color rgba="0.2 0.2 0.2 1.0"/> <!-- Kode warna RGBA (Merah, Hijau, Biru, Transparansi/Alpha) -->
+        </material>
+      </visual>
+
+      <!-- Bagian Collision (Bentuk fisik sederhana untuk perhitungan tabrakan) -->
+      <collision>
+        <origin xyz="0 0 0" rpy="${pi/2} 0 0"/> <!-- Rotasi disamakan dengan bagian visual -->
+        <geometry>
+          <!-- Menggunakan bentuk silinder sederhana agar komputasi fisika lebih ringan daripada file .STL -->
+          <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+        </geometry>
+      </collision>
+
+      <!-- Bagian Inertial (Properti fisika massa dan momen inersia untuk simulasi gravitasi/dorongan) -->
+      <inertial>
+        <origin xyz="0 0 0" rpy="0 0 0"/> <!-- Titik pusat massa berada tepat di tengah roda -->
+        <mass value="${wheel_mass}"/> <!-- Mengambil nilai massa roda dari property di atas -->
+        <!-- Rumus matriks momen inersia standar untuk benda berbentuk silinder pejal -->
+        <inertia
+          ixx="${(wheel_mass/12.0) * (3*wheel_radius*wheel_radius + wheel_width*wheel_width)}" ixy="0" ixz="0"
+          iyy="${(wheel_mass/2.0) * (wheel_radius*wheel_radius)}" iyz="0"
+          izz="${(wheel_mass/12.0) * (3*wheel_radius*wheel_radius + wheel_width*wheel_width)}"/>
+      </inertial>
+    </link>
+
+    <!-- 2. JOINT: Mendefinisikan sambungan/engsel antara badan robot dan roda -->
+    <joint name="${prefix}${side}_wheel_joint" type="continuous"> <!-- Tipe 'continuous' berarti bisa berputar 360 derajat terus-menerus -->
+      <axis xyz="0 1 0"/> <!-- Roda berputar mengelilingi sumbu Y (maju dan mundur) -->
+      <parent link="${prefix}base_link"/> <!-- Induk sambungan adalah badan utama robot (base_link) -->
+      <child link="${prefix}${side}_wheel_link"/> <!-- Anak sambungan adalah roda ini sendiri -->
+      <!-- Menentukan posisi pemasangan roda pada badan robot menggunakan pengali x_reflect (depan/belakang) dan y_reflect (kiri/kanan) -->
+      <origin xyz="${x_reflect*wheel_xoff} ${y_reflect*(wheel_separation/2+wheel_yoff)} ${-wheel_radius}" rpy="0 0 0"/>
+    </joint>
+
+    <!-- 3. GAZEBO: Pengaturan khusus untuk simulator fisika Gazebo -->
+    <gazebo reference="${prefix}${side}_wheel_link"> <!-- Menerapkan pengaturan ini ke link roda di atas -->
+      <surface>
+        <friction>
+          <ode> <!-- Pengaturan mesin fisika ODE (Open Dynamics Engine) -->
+              <mu>1.0</mu>  <!-- Koefisien gesek arah utama (maju/mundur) tinggi agar roda mencengkeram lantai -->
+              <mu2>0.0</mu2> <!-- Koefisien gesek arah menyamping nol (0) untuk mensimulasikan sifat roda Mecanum yang bisa bergeser ke samping -->
+          </ode>
+        </friction>
+      </surface>
+      <visual> <!-- Pengaturan pencahayaan material khusus saat dirender di Gazebo -->
+          <material>
+              <ambient>0.2 0.2 0.2 1.0</ambient>   <!-- Warna pantulan cahaya lingkungan -->
+              <diffuse>0.2 0.2 0.2 1.0</diffuse>   <!-- Warna dasar objek saat terkena cahaya langsung -->
+              <specular>0.2 0.2 0.2 1.0</specular> <!-- Warna kilauan cahaya -->
+              <emissive>0.0 0.0 0.0 0.0</emissive> <!-- Objek tidak memancarkan cahaya sendiri -->
+          </material>
+      </visual>
+    </gazebo>
+
+  </xacro:macro> <!-- Akhir dari template makro roda mecanum -->
+</robot> <!-- Akhir dari file deskripsi robot -->

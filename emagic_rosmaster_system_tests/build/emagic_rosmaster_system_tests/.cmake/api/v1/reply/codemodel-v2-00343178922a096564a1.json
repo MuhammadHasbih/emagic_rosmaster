@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-24e8bf5f72f55caa0418.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "emagic_rosmaster_system_tests",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "emagic_rosmaster_system_tests_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-emagic_rosmaster_system_tests_uninstall-8fdbd5e1396850f0596f.json",
+					"name" : "emagic_rosmaster_system_tests_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "square_mecanum_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-square_mecanum_controller-8cb9f19c5ed4f121bc99.json",
+					"name" : "square_mecanum_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-8ac288f6bb2566571097.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests/build/emagic_rosmaster_system_tests",
+		"source" : "/home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

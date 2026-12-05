@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="mecanum_drive_controller.xmllint"
+  tests="2"
+  errors="0"
+  failures="1"
+  time="12.224"
+>
+  <testcase
+    name="mecanum_drive_plugin.xml"
+    classname="mecanum_drive_controller.xmllint"
+  >
+      <failure message="Diff with 119 lines"><![CDATA[/home/hasbih/emagic_rosmaster/mecanum_drive_controller/mecanum_drive_plugin.xml:1: parser error : Document is empty
+
+^
+]]></failure>
+  </testcase>
+  <testcase
+    name="package.xml"
+    classname="mecanum_drive_controller.xmllint"/>
+  <system-out>Checked files:
+* mecanum_drive_plugin.xml
+* package.xml</system-out>
+</testsuite>

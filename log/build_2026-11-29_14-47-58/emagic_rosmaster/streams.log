@@ -1,0 +1,48 @@
+[0.023s] Invoking command in '/home/hasbih/emagic_rosmaster/build/emagic_rosmaster': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/build/emagic_rosmaster -- -j16 -l16
+[0.045s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.215s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.263s] Error parsing '/home/hasbih/emagic_rosmaster/emagic_rosmaster/package.xml':
+[1.093s] Traceback (most recent call last):
+[1.093s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string
+[1.093s]     root = dom.parseString(data)
+[1.093s]            ^^^^^^^^^^^^^^^^^^^^^
+[1.093s]   File "/usr/lib/python3.12/xml/dom/minidom.py", line 1995, in parseString
+[1.093s]     return expatbuilder.parseString(string)
+[1.093s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.093s]   File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 922, in parseString
+[1.093s]     return builder.parseString(string)
+[1.093s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.093s]   File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 220, in parseString
+[1.093s]     parser.Parse(string, True)
+[1.093s] xml.parsers.expat.ExpatError: mismatched tag: line 26, column 2
+[1.093s] 
+[1.093s] During handling of the above exception, another exception occurred:
+[1.094s] 
+[1.094s] Traceback (most recent call last):
+[1.094s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[1.094s]     main()
+[1.094s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[1.094s]     raise e
+[1.094s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[1.094s]     package = parse_package_string(
+[1.094s]               ^^^^^^^^^^^^^^^^^^^^^
+[1.094s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string
+[1.094s]     raise InvalidPackage('The manifest contains invalid XML:\n%s' % ex, filename)
+[1.094s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/hasbih/emagic_rosmaster/emagic_rosmaster/package.xml':
+[1.094s] The manifest contains invalid XML:
+[1.094s] mismatched tag: line 26, column 2
+[1.129s] CMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[1.129s]   execute_process(/usr/bin/python3
+[1.130s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[1.130s]   /home/hasbih/emagic_rosmaster/emagic_rosmaster/package.xml
+[1.130s]   /home/hasbih/emagic_rosmaster/build/emagic_rosmaster/ament_cmake_core/package.cmake)
+[1.130s]   returned error code 1
+[1.130s] Call Stack (most recent call first):
+[1.130s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[1.130s]   /opt/ros/jazzy/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[1.130s]   CMakeLists.txt:23 (ament_lint_auto_find_test_dependencies)
+[1.130s] 
+[1.130s] 
+[1.130s] -- Configuring incomplete, errors occurred!
+[1.132s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[1.135s] Invoked command in '/home/hasbih/emagic_rosmaster/build/emagic_rosmaster' returned '2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/build/emagic_rosmaster -- -j16 -l16

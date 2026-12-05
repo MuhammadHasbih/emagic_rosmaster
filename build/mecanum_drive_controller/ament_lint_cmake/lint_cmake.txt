@@ -1,0 +1,12 @@
+-- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':
+ - /opt/ros/jazzy/bin/ament_lint_cmake --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml
+
+CMakeLists.txt:7: Weird indentation; use 2 spaces [whitespace/indent]
+CMakeLists.txt:8: Weird indentation; use 2 spaces [whitespace/indent]
+
+
+2 errors
+
+
+-- run_test.py: return code 1
+-- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml'

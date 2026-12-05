@@ -1,0 +1,306 @@
+[0.000000] (-) TimerEvent: {}
+[0.000161] (mecanum_drive_controller) JobQueued: {'identifier': 'mecanum_drive_controller', 'dependencies': OrderedDict({'mecanum_drive_controller': '/home/hasbih/emagic_rosmaster/install/mecanum_drive_controller'})}
+[0.000218] (mecanum_drive_controller) JobStarted: {'identifier': 'mecanum_drive_controller'}
+[0.050391] (mecanum_drive_controller) Command: {'cmd': ['/usr/bin/ctest', '-C', 'Release', '-D', 'ExperimentalTest', '--no-compress-output', '-V', '--force-new-ctest-process'], 'cwd': '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'hasbih', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/hasbih', 'OLDPWD': '/home/hasbih/emagic_rosmaster/mecanum_drive_controller', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2805', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/hasbih/emagic_rosmaster/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'hasbih', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'hasbih', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/hasbih-LOQ-15AHP10:@/tmp/.ICE-unix/2760,unix/hasbih-LOQ-15AHP10:/tmp/.ICE-unix/2760', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/394ee4ec_d358_442e_999f_5ab7c264fef8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.101', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/hasbih/emagic_rosmaster/install/mecanum_drive_controller:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_system_tests:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_gazebo:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_description:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/hasbih/emagic_rosmaster/install/mecanum_drive_controller:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_system_tests:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_gazebo:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_description:/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.061508] (mecanum_drive_controller) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/CTestConfiguration.ini\n'}
+[0.061829] (mecanum_drive_controller) StdoutLine: {'line': b'Parse Config file:/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/CTestConfiguration.ini\n'}
+[0.062026] (mecanum_drive_controller) StdoutLine: {'line': b'   Site: hasbih-LOQ-15AHP10\n'}
+[0.062145] (mecanum_drive_controller) StdoutLine: {'line': b'   Build name: (empty)\n'}
+[0.062256] (mecanum_drive_controller) StdoutLine: {'line': b' Add coverage exclude regular expressions.\n'}
+[0.062342] (mecanum_drive_controller) StdoutLine: {'line': b'Create new tag: 20261116-0524 - Experimental\n'}
+[0.062387] (mecanum_drive_controller) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/CTestConfiguration.ini\n'}
+[0.062421] (mecanum_drive_controller) StdoutLine: {'line': b'Parse Config file:/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/CTestConfiguration.ini\n'}
+[0.062455] (mecanum_drive_controller) StdoutLine: {'line': b'Test project /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller\n'}
+[0.062488] (mecanum_drive_controller) StdoutLine: {'line': b'Constructing a list of tests\n'}
+[0.062521] (mecanum_drive_controller) StdoutLine: {'line': b'Done constructing a list of tests\n'}
+[0.062553] (mecanum_drive_controller) StdoutLine: {'line': b'Updating test list for fixtures\n'}
+[0.062586] (mecanum_drive_controller) StdoutLine: {'line': b'Added 0 tests to meet fixture requirements\n'}
+[0.062618] (mecanum_drive_controller) StdoutLine: {'line': b'Checking test dependency graph...\n'}
+[0.062651] (mecanum_drive_controller) StdoutLine: {'line': b'Checking test dependency graph end\n'}
+[0.062683] (mecanum_drive_controller) StdoutLine: {'line': b'test 1\n'}
+[0.063289] (mecanum_drive_controller) StdoutLine: {'line': b'    Start 1: cppcheck\n'}
+[0.063370] (mecanum_drive_controller) StdoutLine: {'line': b'\n'}
+[0.063414] (mecanum_drive_controller) StdoutLine: {'line': b'1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/cppcheck.xunit.xml" "--package-name" "mecanum_drive_controller" "--output-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/jazzy/bin/ament_cppcheck" "--xunit-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/cppcheck.xunit.xml"\n'}
+[0.063458] (mecanum_drive_controller) StdoutLine: {'line': b'1: Working Directory: /home/hasbih/emagic_rosmaster/mecanum_drive_controller\n'}
+[0.063784] (mecanum_drive_controller) StdoutLine: {'line': b'1: Test timeout computed to be: 300\n'}
+[0.099540] (-) TimerEvent: {}
+[0.104581] (mecanum_drive_controller) StdoutLine: {'line': b"1: -- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':\n"}
+[0.104774] (mecanum_drive_controller) StdoutLine: {'line': b'1:  - /opt/ros/jazzy/bin/ament_cppcheck --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/cppcheck.xunit.xml\n'}
+[0.167764] (mecanum_drive_controller) StdoutLine: {'line': b'1: cppcheck 2.13.0 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.\n'}
+[0.176076] (mecanum_drive_controller) StdoutLine: {'line': b'1: -- run_test.py: return code 0\n'}
+[0.176394] (mecanum_drive_controller) StdoutLine: {'line': b"1: -- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/cppcheck.xunit.xml'\n"}
+[0.182415] (mecanum_drive_controller) StdoutLine: {'line': b'1/4 Test #1: cppcheck .........................   Passed    0.12 sec\n'}
+[0.182685] (mecanum_drive_controller) StdoutLine: {'line': b'test 2\n'}
+[0.182798] (mecanum_drive_controller) StdoutLine: {'line': b'    Start 2: lint_cmake\n'}
+[0.182922] (mecanum_drive_controller) StdoutLine: {'line': b'\n'}
+[0.183009] (mecanum_drive_controller) StdoutLine: {'line': b'2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml" "--package-name" "mecanum_drive_controller" "--output-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/jazzy/bin/ament_lint_cmake" "--xunit-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml"\n'}
+[0.183130] (mecanum_drive_controller) StdoutLine: {'line': b'2: Working Directory: /home/hasbih/emagic_rosmaster/mecanum_drive_controller\n'}
+[0.183216] (mecanum_drive_controller) StdoutLine: {'line': b'2: Test timeout computed to be: 60\n'}
+[0.199642] (-) TimerEvent: {}
+[0.224510] (mecanum_drive_controller) StdoutLine: {'line': b"2: -- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':\n"}
+[0.224737] (mecanum_drive_controller) StdoutLine: {'line': b'2:  - /opt/ros/jazzy/bin/ament_lint_cmake --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml\n'}
+[0.276061] (mecanum_drive_controller) StdoutLine: {'line': b'2: \n'}
+[0.276292] (mecanum_drive_controller) StdoutLine: {'line': b'2: No problems found\n'}
+[0.283219] (mecanum_drive_controller) StdoutLine: {'line': b'2: -- run_test.py: return code 0\n'}
+[0.283494] (mecanum_drive_controller) StdoutLine: {'line': b"2: -- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml'\n"}
+[0.289816] (mecanum_drive_controller) StdoutLine: {'line': b'2/4 Test #2: lint_cmake .......................   Passed    0.11 sec\n'}
+[0.290096] (mecanum_drive_controller) StdoutLine: {'line': b'test 3\n'}
+[0.290225] (mecanum_drive_controller) StdoutLine: {'line': b'    Start 3: uncrustify\n'}
+[0.290341] (mecanum_drive_controller) StdoutLine: {'line': b'\n'}
+[0.290464] (mecanum_drive_controller) StdoutLine: {'line': b'3: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/uncrustify.xunit.xml" "--package-name" "mecanum_drive_controller" "--output-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/jazzy/bin/ament_uncrustify" "--xunit-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/uncrustify.xunit.xml"\n'}
+[0.290612] (mecanum_drive_controller) StdoutLine: {'line': b'3: Working Directory: /home/hasbih/emagic_rosmaster/mecanum_drive_controller\n'}
+[0.290718] (mecanum_drive_controller) StdoutLine: {'line': b'3: Test timeout computed to be: 60\n'}
+[0.299748] (-) TimerEvent: {}
+[0.328990] (mecanum_drive_controller) StdoutLine: {'line': b"3: -- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':\n"}
+[0.329210] (mecanum_drive_controller) StdoutLine: {'line': b'3:  - /opt/ros/jazzy/bin/ament_uncrustify --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/uncrustify.xunit.xml\n'}
+[0.399844] (-) TimerEvent: {}
+[0.421010] (mecanum_drive_controller) StdoutLine: {'line': b"3: Code style divergence in file 'include/mecanum_drive_controller/mecanum_drive_controller.hpp':\n"}
+[0.421197] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.421248] (mecanum_drive_controller) StdoutLine: {'line': b'3: --- include/mecanum_drive_controller/mecanum_drive_controller.hpp\n'}
+[0.421302] (mecanum_drive_controller) StdoutLine: {'line': b'3: +++ include/mecanum_drive_controller/mecanum_drive_controller.hpp.uncrustify\n'}
+[0.421397] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -173 +173 @@\n'}
+[0.421463] (mecanum_drive_controller) StdoutLine: {'line': b'3: -      : feedback(std::cref(feedback_handle)),\n'}
+[0.421528] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    : feedback(std::cref(feedback_handle)),\n'}
+[0.421606] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -175,3 +175,3 @@\n'}
+[0.421658] (mecanum_drive_controller) StdoutLine: {'line': b'3: -   {\n'}
+[0.421721] (mecanum_drive_controller) StdoutLine: {'line': b'3: -   }\n'}
+[0.421916] (mecanum_drive_controller) StdoutLine: {'line': b'3: -};\n'}
+[0.421965] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    {\n'}
+[0.422030] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    }\n'}
+[0.422119] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  };\n'}
+[0.422164] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -210 +210 @@\n'}
+[0.422225] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    realtime_odometry_publisher_ = nullptr;\n'}
+[0.422289] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  realtime_odometry_publisher_ = nullptr;\n'}
+[0.422333] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -213 +213,2 @@\n'}
+[0.422374] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  std::shared_ptr<rclcpp::Publisher<tf2_msgs::msg::TFMessage>> odometry_transform_publisher_ = nullptr;\n'}
+[0.422473] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  std::shared_ptr<rclcpp::Publisher<tf2_msgs::msg::TFMessage>> odometry_transform_publisher_ =\n'}
+[0.422571] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    nullptr;\n'}
+[0.422629] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -215 +216 @@\n'}
+[0.422693] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    realtime_odometry_transform_publisher_ = nullptr;\n'}
+[0.422728] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  realtime_odometry_transform_publisher_ = nullptr;\n'}
+[0.422763] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -264 +265 @@\n'}
+[0.422797] (mecanum_drive_controller) StdoutLine: {'line': b'3: -#endif  // MECANUM_DRIVE_CONTROLLER__MECANUM_DRIVE_CONTROLLER_HPP_\n'}
+[0.422831] (mecanum_drive_controller) StdoutLine: {'line': b'3: +#endif  // MECANUM_DRIVE_CONTROLLER__MECANUM_DRIVE_CONTROLLER_HPP_\n'}
+[0.422866] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.422904] (mecanum_drive_controller) StdoutLine: {'line': b"3: Code style divergence in file 'include/mecanum_drive_controller/odometry.hpp':\n"}
+[0.422938] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.422970] (mecanum_drive_controller) StdoutLine: {'line': b'3: --- include/mecanum_drive_controller/odometry.hpp\n'}
+[0.423004] (mecanum_drive_controller) StdoutLine: {'line': b'3: +++ include/mecanum_drive_controller/odometry.hpp.uncrustify\n'}
+[0.423037] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -86,6 +86,6 @@\n'}
+[0.423069] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getX() const { return x_; }\n'}
+[0.423102] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getY() const { return y_; }\n'}
+[0.423134] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getHeading() const { return heading_; }\n'}
+[0.423166] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getLinearX() const { return linear_x_; }\n'}
+[0.423200] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getLinearY() const { return linear_y_; }\n'}
+[0.423232] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getAngular() const { return angular_; }\n'}
+[0.423264] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getX() const {return x_;}\n'}
+[0.423297] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getY() const {return y_;}\n'}
+[0.423330] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getHeading() const {return heading_;}\n'}
+[0.423363] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getLinearX() const {return linear_x_;}\n'}
+[0.423396] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getLinearY() const {return linear_y_;}\n'}
+[0.423429] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getAngular() const {return angular_;}\n'}
+[0.423462] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -180 +180 @@\n'}
+[0.423503] (mecanum_drive_controller) StdoutLine: {'line': b'3: -#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_\n'}
+[0.423535] (mecanum_drive_controller) StdoutLine: {'line': b'3: +#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_\n'}
+[0.423568] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.423600] (mecanum_drive_controller) StdoutLine: {'line': b"3: Code style divergence in file 'include/mecanum_drive_controller/speed_limiter.hpp':\n"}
+[0.423631] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.423663] (mecanum_drive_controller) StdoutLine: {'line': b'3: --- include/mecanum_drive_controller/speed_limiter.hpp\n'}
+[0.423695] (mecanum_drive_controller) StdoutLine: {'line': b'3: +++ include/mecanum_drive_controller/speed_limiter.hpp.uncrustify\n'}
+[0.423727] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -86,6 +86,6 @@\n'}
+[0.423760] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getX() const { return x_; }\n'}
+[0.423791] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getY() const { return y_; }\n'}
+[0.423822] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getHeading() const { return heading_; }\n'}
+[0.423854] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getLinearX() const { return linear_x_; }\n'}
+[0.423914] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getLinearY() const { return linear_y_; }\n'}
+[0.423949] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  double getAngular() const { return angular_; }\n'}
+[0.423982] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getX() const {return x_;}\n'}
+[0.424014] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getY() const {return y_;}\n'}
+[0.424046] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getHeading() const {return heading_;}\n'}
+[0.424078] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getLinearX() const {return linear_x_;}\n'}
+[0.424111] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getLinearY() const {return linear_y_;}\n'}
+[0.424143] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  double getAngular() const {return angular_;}\n'}
+[0.424174] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -180 +180 @@\n'}
+[0.424205] (mecanum_drive_controller) StdoutLine: {'line': b'3: -#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_\n'}
+[0.424236] (mecanum_drive_controller) StdoutLine: {'line': b'3: +#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_\n'}
+[0.424268] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.424300] (mecanum_drive_controller) StdoutLine: {'line': b"3: Code style divergence in file 'include/mecanum_drive_controller/visibility_control.h':\n"}
+[0.424332] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.424363] (mecanum_drive_controller) StdoutLine: {'line': b'3: --- include/mecanum_drive_controller/visibility_control.h\n'}
+[0.424395] (mecanum_drive_controller) StdoutLine: {'line': b'3: +++ include/mecanum_drive_controller/visibility_control.h.uncrustify\n'}
+[0.424427] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -50 +50 @@\n'}
+[0.424458] (mecanum_drive_controller) StdoutLine: {'line': b'3: -#endif  // MECANUM_DRIVE_CONTROLLER__VISIBILITY_CONTROL_H_\n'}
+[0.424491] (mecanum_drive_controller) StdoutLine: {'line': b'3: +#endif  // MECANUM_DRIVE_CONTROLLER__VISIBILITY_CONTROL_H_\n'}
+[0.424521] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.424553] (mecanum_drive_controller) StdoutLine: {'line': b"3: Code style divergence in file 'src/odometry.cpp':\n"}
+[0.424584] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.424615] (mecanum_drive_controller) StdoutLine: {'line': b'3: --- src/odometry.cpp\n'}
+[0.424646] (mecanum_drive_controller) StdoutLine: {'line': b'3: +++ src/odometry.cpp.uncrustify\n'}
+[0.424678] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -89,2 +89 @@\n'}
+[0.424710] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  if (dt < 0.0001)\n'}
+[0.424747] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.424778] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  if (dt < 0.0001) {\n'}
+[0.424809] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -150,3 +149,3 @@\n'}
+[0.424840] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                          front_right_wheel_radius_ * front_right_vel +\n'}
+[0.424880] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                          back_left_wheel_radius_ * back_left_vel +\n'}
+[0.424918] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                          back_right_wheel_radius_ * back_right_vel) * 0.25;\n'}
+[0.424951] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    front_right_wheel_radius_ * front_right_vel +\n'}
+[0.424983] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    back_left_wheel_radius_ * back_left_vel +\n'}
+[0.425015] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    back_right_wheel_radius_ * back_right_vel) * 0.25;\n'}
+[0.425047] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -156,3 +155,3 @@\n'}
+[0.425079] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                          front_right_wheel_radius_ * front_right_vel +\n'}
+[0.425111] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                          back_left_wheel_radius_ * back_left_vel -\n'}
+[0.425143] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                          back_right_wheel_radius_ * back_right_vel) * 0.25;\n'}
+[0.425176] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    front_right_wheel_radius_ * front_right_vel +\n'}
+[0.425208] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    back_left_wheel_radius_ * back_left_vel -\n'}
+[0.425239] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    back_right_wheel_radius_ * back_right_vel) * 0.25;\n'}
+[0.425270] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -162,4 +161,4 @@\n'}
+[0.425301] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                         front_right_wheel_radius_ * front_right_vel -\n'}
+[0.425331] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                         back_left_wheel_radius_ * back_left_vel +\n'}
+[0.425365] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                         back_right_wheel_radius_ * back_right_vel) /\n'}
+[0.425396] (mecanum_drive_controller) StdoutLine: {'line': b'3: -                        (4.0 * (L + W));\n'}
+[0.425427] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    front_right_wheel_radius_ * front_right_vel -\n'}
+[0.425459] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    back_left_wheel_radius_ * back_left_vel +\n'}
+[0.425490] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    back_right_wheel_radius_ * back_right_vel) /\n'}
+[0.425521] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    (4.0 * (L + W));\n'}
+[0.425553] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -286,2 +285 @@\n'}
+[0.425585] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  if (fabs(angular) < 1e-6)\n'}
+[0.425616] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.425648] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  if (fabs(angular) < 1e-6) {\n'}
+[0.425679] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -289,3 +287 @@\n'}
+[0.425710] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  }\n'}
+[0.425741] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  else\n'}
+[0.425773] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.425803] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  } else {\n'}
+[0.425835] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -316 +312 @@\n'}
+[0.425867] (mecanum_drive_controller) StdoutLine: {'line': b'3: -}  // namespace mecanum_drive_controller\n'}
+[0.426078] (mecanum_drive_controller) StdoutLine: {'line': b'3: +}  // namespace mecanum_drive_controller\n'}
+[0.426199] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.426324] (mecanum_drive_controller) StdoutLine: {'line': b"3: Code style divergence in file 'src/speed_limiter.cpp':\n"}
+[0.426411] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.426496] (mecanum_drive_controller) StdoutLine: {'line': b'3: --- src/speed_limiter.cpp\n'}
+[0.426579] (mecanum_drive_controller) StdoutLine: {'line': b'3: +++ src/speed_limiter.cpp.uncrustify\n'}
+[0.426662] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -61,2 +61 @@\n'}
+[0.426744] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  if (has_velocity_limits_)\n'}
+[0.426825] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.426917] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  if (has_velocity_limits_) {\n'}
+[0.427000] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -64,2 +63 @@\n'}
+[0.427080] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    if (std::isnan(max_velocity_))\n'}
+[0.427161] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    {\n'}
+[0.427221] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    if (std::isnan(max_velocity_)) {\n'}
+[0.427255] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -70,2 +68 @@\n'}
+[0.427289] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    if (std::isnan(min_velocity_))\n'}
+[0.427323] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    {\n'}
+[0.427355] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    if (std::isnan(min_velocity_)) {\n'}
+[0.427387] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -77,2 +74 @@\n'}
+[0.427419] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  if (has_acceleration_limits_)\n'}
+[0.427451] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.427483] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  if (has_acceleration_limits_) {\n'}
+[0.427515] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -80,3 +76,3 @@\n'}
+[0.427546] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    if (std::isnan(max_acceleration_))\n'}
+[0.427578] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    {\n'}
+[0.427609] (mecanum_drive_controller) StdoutLine: {'line': b'3: -      throw std::runtime_error("Cannot apply acceleration limits if max_acceleration is not specified");\n'}
+[0.427646] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    if (std::isnan(max_acceleration_)) {\n'}
+[0.427679] (mecanum_drive_controller) StdoutLine: {'line': b'3: +      throw std::runtime_error(\n'}
+[0.427710] (mecanum_drive_controller) StdoutLine: {'line': b'3: +          "Cannot apply acceleration limits if max_acceleration is not specified");\n'}
+[0.427744] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -86,2 +82 @@\n'}
+[0.427776] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    if (std::isnan(min_acceleration_))\n'}
+[0.427808] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    {\n'}
+[0.427841] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    if (std::isnan(min_acceleration_)) {\n'}
+[0.427881] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -93,2 +88 @@\n'}
+[0.427920] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  if (has_jerk_limits_)\n'}
+[0.427952] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.427984] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  if (has_jerk_limits_) {\n'}
+[0.428016] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -96,2 +90 @@\n'}
+[0.428048] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    if (std::isnan(max_jerk_))\n'}
+[0.428079] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    {\n'}
+[0.428112] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    if (std::isnan(max_jerk_)) {\n'}
+[0.428144] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -102,2 +95 @@\n'}
+[0.428176] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    if (std::isnan(min_jerk_))\n'}
+[0.428207] (mecanum_drive_controller) StdoutLine: {'line': b'3: -    {\n'}
+[0.428239] (mecanum_drive_controller) StdoutLine: {'line': b'3: +    if (std::isnan(min_jerk_)) {\n'}
+[0.428276] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -145,2 +137 @@\n'}
+[0.428307] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  if (has_velocity_limits_)\n'}
+[0.428338] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.428370] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  if (has_velocity_limits_) {\n'}
+[0.428402] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -167,2 +158 @@\n'}
+[0.428432] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  if (has_acceleration_limits_)\n'}
+[0.428464] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.428495] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  if (has_acceleration_limits_) {\n'}
+[0.428527] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -198,2 +188 @@\n'}
+[0.428558] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  if (has_jerk_limits_)\n'}
+[0.428589] (mecanum_drive_controller) StdoutLine: {'line': b'3: -  {\n'}
+[0.428619] (mecanum_drive_controller) StdoutLine: {'line': b'3: +  if (has_jerk_limits_) {\n'}
+[0.428650] (mecanum_drive_controller) StdoutLine: {'line': b'3: @@ -220 +209 @@\n'}
+[0.428681] (mecanum_drive_controller) StdoutLine: {'line': b'3: -}  // namespace mecanum_drive_controller\n'}
+[0.428713] (mecanum_drive_controller) StdoutLine: {'line': b'3: +}  // namespace mecanum_drive_controller\n'}
+[0.428744] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.428775] (mecanum_drive_controller) StdoutLine: {'line': b'3: 6 files with code style divergence\n'}
+[0.428807] (mecanum_drive_controller) StdoutLine: {'line': b"3: No code style divergence in file 'src/mecanum_drive_controller.cpp'\n"}
+[0.428839] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.428876] (mecanum_drive_controller) StdoutLine: {'line': b"3: No code style divergence in file 'test/test_load_mecanum_drive_controller.cpp'\n"}
+[0.428907] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.428939] (mecanum_drive_controller) StdoutLine: {'line': b"3: No code style divergence in file 'test/test_mecanum_drive_controller.cpp'\n"}
+[0.428970] (mecanum_drive_controller) StdoutLine: {'line': b'3: \n'}
+[0.431016] (mecanum_drive_controller) StdoutLine: {'line': b'3: -- run_test.py: return code 1\n'}
+[0.431225] (mecanum_drive_controller) StdoutLine: {'line': b"3: -- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/uncrustify.xunit.xml'\n"}
+[0.438333] (mecanum_drive_controller) StdoutLine: {'line': b'3/4 Test #3: uncrustify .......................***Failed    0.15 sec\n'}
+[0.438589] (mecanum_drive_controller) StdoutLine: {'line': b'test 4\n'}
+[0.438699] (mecanum_drive_controller) StdoutLine: {'line': b'    Start 4: xmllint\n'}
+[0.438796] (mecanum_drive_controller) StdoutLine: {'line': b'\n'}
+[0.438904] (mecanum_drive_controller) StdoutLine: {'line': b'4: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml" "--package-name" "mecanum_drive_controller" "--output-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/ament_xmllint/xmllint.txt" "--command" "/opt/ros/jazzy/bin/ament_xmllint" "--xunit-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml"\n'}
+[0.439027] (mecanum_drive_controller) StdoutLine: {'line': b'4: Working Directory: /home/hasbih/emagic_rosmaster/mecanum_drive_controller\n'}
+[0.439117] (mecanum_drive_controller) StdoutLine: {'line': b'4: Test timeout computed to be: 60\n'}
+[0.476618] (mecanum_drive_controller) StdoutLine: {'line': b"4: -- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':\n"}
+[0.476850] (mecanum_drive_controller) StdoutLine: {'line': b'4:  - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml\n'}
+[0.499948] (-) TimerEvent: {}
+[0.600515] (-) TimerEvent: {}
+[0.700983] (-) TimerEvent: {}
+[0.802082] (-) TimerEvent: {}
+[0.903038] (-) TimerEvent: {}
+[1.003770] (-) TimerEvent: {}
+[1.104448] (-) TimerEvent: {}
+[1.205428] (-) TimerEvent: {}
+[1.306442] (-) TimerEvent: {}
+[1.407477] (-) TimerEvent: {}
+[1.508432] (-) TimerEvent: {}
+[1.608988] (-) TimerEvent: {}
+[1.709932] (-) TimerEvent: {}
+[1.810465] (-) TimerEvent: {}
+[1.911418] (-) TimerEvent: {}
+[2.012398] (-) TimerEvent: {}
+[2.113379] (-) TimerEvent: {}
+[2.194443] (mecanum_drive_controller) StdoutLine: {'line': b"4: File 'mecanum_drive_plugin.xml' is invalid:\n"}
+[2.195160] (mecanum_drive_controller) StdoutLine: {'line': b'4: /home/hasbih/emagic_rosmaster/mecanum_drive_controller/mecanum_drive_plugin.xml:1: parser error : Document is empty\n'}
+[2.195254] (mecanum_drive_controller) StdoutLine: {'line': b'4: \n'}
+[2.195329] (mecanum_drive_controller) StdoutLine: {'line': b'4: ^\n'}
+[2.195384] (mecanum_drive_controller) StdoutLine: {'line': b'4: \n'}
+[2.195439] (mecanum_drive_controller) StdoutLine: {'line': b'4: 1 files are invalid\n'}
+[2.195496] (mecanum_drive_controller) StdoutLine: {'line': b"4: File 'package.xml' is valid\n"}
+[2.195550] (mecanum_drive_controller) StdoutLine: {'line': b'4: \n'}
+[2.206731] (mecanum_drive_controller) StdoutLine: {'line': b'4: -- run_test.py: return code 1\n'}
+[2.206970] (mecanum_drive_controller) StdoutLine: {'line': b"4: -- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml'\n"}
+[2.213523] (mecanum_drive_controller) StdoutLine: {'line': b'4/4 Test #4: xmllint ..........................***Failed    1.77 sec\n'}
+[2.213720] (-) TimerEvent: {}
+[2.213983] (mecanum_drive_controller) StdoutLine: {'line': b'\n'}
+[2.214213] (mecanum_drive_controller) StdoutLine: {'line': b'50% tests passed\x1b[0;0m, \x1b[0;31m2 tests failed\x1b[0;0m out of 4\n'}
+[2.214328] (mecanum_drive_controller) StdoutLine: {'line': b'\n'}
+[2.214424] (mecanum_drive_controller) StdoutLine: {'line': b'Label Time Summary:\n'}
+[2.214520] (mecanum_drive_controller) StdoutLine: {'line': b'cppcheck      =   0.12 sec*proc (1 test)\n'}
+[2.214613] (mecanum_drive_controller) StdoutLine: {'line': b'lint_cmake    =   0.11 sec*proc (1 test)\n'}
+[2.214701] (mecanum_drive_controller) StdoutLine: {'line': b'linter        =   2.15 sec*proc (4 tests)\n'}
+[2.214786] (mecanum_drive_controller) StdoutLine: {'line': b'uncrustify    =   0.15 sec*proc (1 test)\n'}
+[2.214881] (mecanum_drive_controller) StdoutLine: {'line': b'xmllint       =   1.77 sec*proc (1 test)\n'}
+[2.214969] (mecanum_drive_controller) StdoutLine: {'line': b'\n'}
+[2.215093] (mecanum_drive_controller) StdoutLine: {'line': b'Total Test time (real) =   2.15 sec\n'}
+[2.215221] (mecanum_drive_controller) StdoutLine: {'line': b'\n'}
+[2.215314] (mecanum_drive_controller) StdoutLine: {'line': b'The following tests FAILED:\n'}
+[2.215368] (mecanum_drive_controller) StdoutLine: {'line': b'\t\x1b[0;31m  3 - uncrustify (Failed)\x1b[0;0m\n'}
+[2.215430] (mecanum_drive_controller) StdoutLine: {'line': b'\t\x1b[0;31m  4 - xmllint (Failed)\x1b[0;0m\n'}
+[2.216634] (mecanum_drive_controller) StderrLine: {'line': b'Errors while running CTest\n'}
+[2.216749] (mecanum_drive_controller) StderrLine: {'line': b'Output from these tests are in: /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/Testing/Temporary/LastTest.log\n'}
+[2.216805] (mecanum_drive_controller) StderrLine: {'line': b'Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.\n'}
+[2.218643] (mecanum_drive_controller) CommandEnded: {'returncode': 8}
+[2.218833] (mecanum_drive_controller) TestFailure: {'identifier': 'mecanum_drive_controller'}
+[2.218847] (mecanum_drive_controller) JobEnded: {'identifier': 'mecanum_drive_controller', 'rc': 0}
+[2.219513] (-) EventReactorShutdown: {}

@@ -1,0 +1,282 @@
+[0.022s] Invoking command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.029s] UpdateCTestConfiguration  from :/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/CTestConfiguration.ini
+[0.029s] Parse Config file:/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/CTestConfiguration.ini
+[0.029s]    Site: hasbih-LOQ-15AHP10
+[0.029s]    Build name: (empty)
+[0.030s]  Add coverage exclude regular expressions.
+[0.030s] Create new tag: 20261116-0548 - Experimental
+[0.030s] UpdateCTestConfiguration  from :/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/CTestConfiguration.ini
+[0.030s] Parse Config file:/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/CTestConfiguration.ini
+[0.030s] Test project /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller
+[0.030s] Constructing a list of tests
+[0.030s] Done constructing a list of tests
+[0.030s] Updating test list for fixtures
+[0.030s] Added 0 tests to meet fixture requirements
+[0.030s] Checking test dependency graph...
+[0.030s] Checking test dependency graph end
+[0.030s] test 1
+[0.030s]     Start 1: cppcheck
+[0.030s] 
+[0.030s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/cppcheck.xunit.xml" "--package-name" "mecanum_drive_controller" "--output-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/jazzy/bin/ament_cppcheck" "--xunit-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/cppcheck.xunit.xml"
+[0.030s] 1: Working Directory: /home/hasbih/emagic_rosmaster/mecanum_drive_controller
+[0.030s] 1: Test timeout computed to be: 300
+[0.068s] 1: -- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':
+[0.068s] 1:  - /opt/ros/jazzy/bin/ament_cppcheck --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/cppcheck.xunit.xml
+[0.120s] 1: cppcheck 2.13.0 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+[0.128s] 1: -- run_test.py: return code 0
+[0.128s] 1: -- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/cppcheck.xunit.xml'
+[0.135s] 1/4 Test #1: cppcheck .........................   Passed    0.10 sec
+[0.135s] test 2
+[0.135s]     Start 2: lint_cmake
+[0.135s] 
+[0.135s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml" "--package-name" "mecanum_drive_controller" "--output-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/jazzy/bin/ament_lint_cmake" "--xunit-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml"
+[0.135s] 2: Working Directory: /home/hasbih/emagic_rosmaster/mecanum_drive_controller
+[0.135s] 2: Test timeout computed to be: 60
+[0.172s] 2: -- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':
+[0.172s] 2:  - /opt/ros/jazzy/bin/ament_lint_cmake --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml
+[0.218s] 2: CMakeLists.txt:7: Weird indentation; use 2 spaces [whitespace/indent]
+[0.218s] 2: CMakeLists.txt:8: Weird indentation; use 2 spaces [whitespace/indent]
+[0.218s] 2: 
+[0.218s] 2: 
+[0.218s] 2: 2 errors
+[0.225s] 2: -- run_test.py: return code 1
+[0.225s] 2: -- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/lint_cmake.xunit.xml'
+[0.232s] 2/4 Test #2: lint_cmake .......................***Failed    0.10 sec
+[0.232s] test 3
+[0.232s]     Start 3: uncrustify
+[0.232s] 
+[0.232s] 3: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/uncrustify.xunit.xml" "--package-name" "mecanum_drive_controller" "--output-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/jazzy/bin/ament_uncrustify" "--xunit-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/uncrustify.xunit.xml"
+[0.232s] 3: Working Directory: /home/hasbih/emagic_rosmaster/mecanum_drive_controller
+[0.232s] 3: Test timeout computed to be: 60
+[0.270s] 3: -- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':
+[0.270s] 3:  - /opt/ros/jazzy/bin/ament_uncrustify --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/uncrustify.xunit.xml
+[0.351s] 3: Code style divergence in file 'include/mecanum_drive_controller/mecanum_drive_controller.hpp':
+[0.351s] 3: 
+[0.351s] 3: --- include/mecanum_drive_controller/mecanum_drive_controller.hpp
+[0.352s] 3: +++ include/mecanum_drive_controller/mecanum_drive_controller.hpp.uncrustify
+[0.352s] 3: @@ -173 +173 @@
+[0.352s] 3: -      : feedback(std::cref(feedback_handle)),
+[0.352s] 3: +    : feedback(std::cref(feedback_handle)),
+[0.352s] 3: @@ -175,3 +175,3 @@
+[0.352s] 3: -   {
+[0.352s] 3: -   }
+[0.352s] 3: -};
+[0.352s] 3: +    {
+[0.352s] 3: +    }
+[0.352s] 3: +  };
+[0.352s] 3: @@ -210 +210 @@
+[0.352s] 3: -    realtime_odometry_publisher_ = nullptr;
+[0.352s] 3: +  realtime_odometry_publisher_ = nullptr;
+[0.352s] 3: @@ -213 +213,2 @@
+[0.352s] 3: -  std::shared_ptr<rclcpp::Publisher<tf2_msgs::msg::TFMessage>> odometry_transform_publisher_ = nullptr;
+[0.352s] 3: +  std::shared_ptr<rclcpp::Publisher<tf2_msgs::msg::TFMessage>> odometry_transform_publisher_ =
+[0.352s] 3: +    nullptr;
+[0.353s] 3: @@ -215 +216 @@
+[0.353s] 3: -    realtime_odometry_transform_publisher_ = nullptr;
+[0.353s] 3: +  realtime_odometry_transform_publisher_ = nullptr;
+[0.353s] 3: @@ -264 +265 @@
+[0.353s] 3: -#endif  // MECANUM_DRIVE_CONTROLLER__MECANUM_DRIVE_CONTROLLER_HPP_
+[0.353s] 3: +#endif  // MECANUM_DRIVE_CONTROLLER__MECANUM_DRIVE_CONTROLLER_HPP_
+[0.353s] 3: 
+[0.353s] 3: Code style divergence in file 'include/mecanum_drive_controller/odometry.hpp':
+[0.353s] 3: 
+[0.353s] 3: --- include/mecanum_drive_controller/odometry.hpp
+[0.353s] 3: +++ include/mecanum_drive_controller/odometry.hpp.uncrustify
+[0.353s] 3: @@ -86,6 +86,6 @@
+[0.353s] 3: -  double getX() const { return x_; }
+[0.353s] 3: -  double getY() const { return y_; }
+[0.353s] 3: -  double getHeading() const { return heading_; }
+[0.353s] 3: -  double getLinearX() const { return linear_x_; }
+[0.353s] 3: -  double getLinearY() const { return linear_y_; }
+[0.353s] 3: -  double getAngular() const { return angular_; }
+[0.353s] 3: +  double getX() const {return x_;}
+[0.353s] 3: +  double getY() const {return y_;}
+[0.353s] 3: +  double getHeading() const {return heading_;}
+[0.353s] 3: +  double getLinearX() const {return linear_x_;}
+[0.353s] 3: +  double getLinearY() const {return linear_y_;}
+[0.353s] 3: +  double getAngular() const {return angular_;}
+[0.354s] 3: @@ -180 +180 @@
+[0.354s] 3: -#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_
+[0.354s] 3: +#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_
+[0.354s] 3: 
+[0.354s] 3: Code style divergence in file 'include/mecanum_drive_controller/speed_limiter.hpp':
+[0.354s] 3: 
+[0.354s] 3: --- include/mecanum_drive_controller/speed_limiter.hpp
+[0.354s] 3: +++ include/mecanum_drive_controller/speed_limiter.hpp.uncrustify
+[0.354s] 3: @@ -86,6 +86,6 @@
+[0.354s] 3: -  double getX() const { return x_; }
+[0.354s] 3: -  double getY() const { return y_; }
+[0.354s] 3: -  double getHeading() const { return heading_; }
+[0.354s] 3: -  double getLinearX() const { return linear_x_; }
+[0.354s] 3: -  double getLinearY() const { return linear_y_; }
+[0.354s] 3: -  double getAngular() const { return angular_; }
+[0.354s] 3: +  double getX() const {return x_;}
+[0.354s] 3: +  double getY() const {return y_;}
+[0.354s] 3: +  double getHeading() const {return heading_;}
+[0.354s] 3: +  double getLinearX() const {return linear_x_;}
+[0.354s] 3: +  double getLinearY() const {return linear_y_;}
+[0.354s] 3: +  double getAngular() const {return angular_;}
+[0.354s] 3: @@ -180 +180 @@
+[0.354s] 3: -#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_
+[0.354s] 3: +#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_
+[0.354s] 3: 
+[0.355s] 3: Code style divergence in file 'include/mecanum_drive_controller/visibility_control.h':
+[0.355s] 3: 
+[0.355s] 3: --- include/mecanum_drive_controller/visibility_control.h
+[0.355s] 3: +++ include/mecanum_drive_controller/visibility_control.h.uncrustify
+[0.355s] 3: @@ -50 +50 @@
+[0.355s] 3: -#endif  // MECANUM_DRIVE_CONTROLLER__VISIBILITY_CONTROL_H_
+[0.355s] 3: +#endif  // MECANUM_DRIVE_CONTROLLER__VISIBILITY_CONTROL_H_
+[0.355s] 3: 
+[0.355s] 3: Code style divergence in file 'src/odometry.cpp':
+[0.355s] 3: 
+[0.355s] 3: --- src/odometry.cpp
+[0.355s] 3: +++ src/odometry.cpp.uncrustify
+[0.355s] 3: @@ -89,2 +89 @@
+[0.355s] 3: -  if (dt < 0.0001)
+[0.355s] 3: -  {
+[0.355s] 3: +  if (dt < 0.0001) {
+[0.355s] 3: @@ -150,3 +149,3 @@
+[0.355s] 3: -                          front_right_wheel_radius_ * front_right_vel +
+[0.355s] 3: -                          back_left_wheel_radius_ * back_left_vel +
+[0.355s] 3: -                          back_right_wheel_radius_ * back_right_vel) * 0.25;
+[0.355s] 3: +    front_right_wheel_radius_ * front_right_vel +
+[0.355s] 3: +    back_left_wheel_radius_ * back_left_vel +
+[0.355s] 3: +    back_right_wheel_radius_ * back_right_vel) * 0.25;
+[0.355s] 3: @@ -156,3 +155,3 @@
+[0.356s] 3: -                          front_right_wheel_radius_ * front_right_vel +
+[0.356s] 3: -                          back_left_wheel_radius_ * back_left_vel -
+[0.356s] 3: -                          back_right_wheel_radius_ * back_right_vel) * 0.25;
+[0.356s] 3: +    front_right_wheel_radius_ * front_right_vel +
+[0.356s] 3: +    back_left_wheel_radius_ * back_left_vel -
+[0.356s] 3: +    back_right_wheel_radius_ * back_right_vel) * 0.25;
+[0.356s] 3: @@ -162,4 +161,4 @@
+[0.356s] 3: -                         front_right_wheel_radius_ * front_right_vel -
+[0.356s] 3: -                         back_left_wheel_radius_ * back_left_vel +
+[0.356s] 3: -                         back_right_wheel_radius_ * back_right_vel) /
+[0.356s] 3: -                        (4.0 * (L + W));
+[0.356s] 3: +    front_right_wheel_radius_ * front_right_vel -
+[0.356s] 3: +    back_left_wheel_radius_ * back_left_vel +
+[0.356s] 3: +    back_right_wheel_radius_ * back_right_vel) /
+[0.356s] 3: +    (4.0 * (L + W));
+[0.356s] 3: @@ -286,2 +285 @@
+[0.356s] 3: -  if (fabs(angular) < 1e-6)
+[0.356s] 3: -  {
+[0.356s] 3: +  if (fabs(angular) < 1e-6) {
+[0.356s] 3: @@ -289,3 +287 @@
+[0.356s] 3: -  }
+[0.356s] 3: -  else
+[0.356s] 3: -  {
+[0.356s] 3: +  } else {
+[0.356s] 3: @@ -316 +312 @@
+[0.357s] 3: -}  // namespace mecanum_drive_controller
+[0.357s] 3: +}  // namespace mecanum_drive_controller
+[0.357s] 3: 
+[0.357s] 3: Code style divergence in file 'src/speed_limiter.cpp':
+[0.357s] 3: 
+[0.357s] 3: --- src/speed_limiter.cpp
+[0.357s] 3: +++ src/speed_limiter.cpp.uncrustify
+[0.357s] 3: @@ -61,2 +61 @@
+[0.357s] 3: -  if (has_velocity_limits_)
+[0.357s] 3: -  {
+[0.357s] 3: +  if (has_velocity_limits_) {
+[0.357s] 3: @@ -64,2 +63 @@
+[0.357s] 3: -    if (std::isnan(max_velocity_))
+[0.357s] 3: -    {
+[0.357s] 3: +    if (std::isnan(max_velocity_)) {
+[0.357s] 3: @@ -70,2 +68 @@
+[0.357s] 3: -    if (std::isnan(min_velocity_))
+[0.357s] 3: -    {
+[0.357s] 3: +    if (std::isnan(min_velocity_)) {
+[0.357s] 3: @@ -77,2 +74 @@
+[0.357s] 3: -  if (has_acceleration_limits_)
+[0.357s] 3: -  {
+[0.357s] 3: +  if (has_acceleration_limits_) {
+[0.357s] 3: @@ -80,3 +76,3 @@
+[0.357s] 3: -    if (std::isnan(max_acceleration_))
+[0.358s] 3: -    {
+[0.358s] 3: -      throw std::runtime_error("Cannot apply acceleration limits if max_acceleration is not specified");
+[0.358s] 3: +    if (std::isnan(max_acceleration_)) {
+[0.358s] 3: +      throw std::runtime_error(
+[0.358s] 3: +          "Cannot apply acceleration limits if max_acceleration is not specified");
+[0.358s] 3: @@ -86,2 +82 @@
+[0.358s] 3: -    if (std::isnan(min_acceleration_))
+[0.358s] 3: -    {
+[0.358s] 3: +    if (std::isnan(min_acceleration_)) {
+[0.358s] 3: @@ -93,2 +88 @@
+[0.358s] 3: -  if (has_jerk_limits_)
+[0.358s] 3: -  {
+[0.358s] 3: +  if (has_jerk_limits_) {
+[0.358s] 3: @@ -96,2 +90 @@
+[0.358s] 3: -    if (std::isnan(max_jerk_))
+[0.358s] 3: -    {
+[0.358s] 3: +    if (std::isnan(max_jerk_)) {
+[0.358s] 3: @@ -102,2 +95 @@
+[0.358s] 3: -    if (std::isnan(min_jerk_))
+[0.358s] 3: -    {
+[0.358s] 3: +    if (std::isnan(min_jerk_)) {
+[0.358s] 3: @@ -145,2 +137 @@
+[0.358s] 3: -  if (has_velocity_limits_)
+[0.358s] 3: -  {
+[0.359s] 3: +  if (has_velocity_limits_) {
+[0.359s] 3: @@ -167,2 +158 @@
+[0.359s] 3: -  if (has_acceleration_limits_)
+[0.359s] 3: -  {
+[0.359s] 3: +  if (has_acceleration_limits_) {
+[0.359s] 3: @@ -198,2 +188 @@
+[0.359s] 3: -  if (has_jerk_limits_)
+[0.359s] 3: -  {
+[0.359s] 3: +  if (has_jerk_limits_) {
+[0.359s] 3: @@ -220 +209 @@
+[0.359s] 3: -}  // namespace mecanum_drive_controller
+[0.359s] 3: +}  // namespace mecanum_drive_controller
+[0.359s] 3: 
+[0.359s] 3: 6 files with code style divergence
+[0.359s] 3: No code style divergence in file 'src/mecanum_drive_controller.cpp'
+[0.359s] 3: 
+[0.359s] 3: No code style divergence in file 'test/test_load_mecanum_drive_controller.cpp'
+[0.359s] 3: 
+[0.359s] 3: No code style divergence in file 'test/test_mecanum_drive_controller.cpp'
+[0.359s] 3: 
+[0.359s] 3: -- run_test.py: return code 1
+[0.359s] 3: -- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/uncrustify.xunit.xml'
+[0.365s] 3/4 Test #3: uncrustify .......................***Failed    0.13 sec
+[0.366s] test 4
+[0.366s]     Start 4: xmllint
+[0.366s] 
+[0.366s] 4: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml" "--package-name" "mecanum_drive_controller" "--output-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/ament_xmllint/xmllint.txt" "--command" "/opt/ros/jazzy/bin/ament_xmllint" "--xunit-file" "/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml"
+[0.366s] 4: Working Directory: /home/hasbih/emagic_rosmaster/mecanum_drive_controller
+[0.366s] 4: Test timeout computed to be: 60
+[0.404s] 4: -- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':
+[0.404s] 4:  - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml
+[12.674s] 4: File 'mecanum_drive_plugin.xml' is invalid:
+[12.674s] 4: /home/hasbih/emagic_rosmaster/mecanum_drive_controller/mecanum_drive_plugin.xml:1: parser error : Document is empty
+[12.674s] 4: 
+[12.674s] 4: ^
+[12.674s] 4: 
+[12.674s] 4: 1 files are invalid
+[12.674s] 4: File 'package.xml' is valid
+[12.674s] 4: 
+[12.685s] 4: -- run_test.py: return code 1
+[12.685s] 4: -- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml'
+[12.692s] 4/4 Test #4: xmllint ..........................***Failed   12.33 sec
+[12.693s] 
+[12.693s] 25% tests passed[0;0m, [0;31m3 tests failed[0;0m out of 4
+[12.693s] 
+[12.693s] Label Time Summary:
+[12.693s] cppcheck      =   0.10 sec*proc (1 test)
+[12.693s] lint_cmake    =   0.10 sec*proc (1 test)
+[12.693s] linter        =  12.66 sec*proc (4 tests)
+[12.693s] uncrustify    =   0.13 sec*proc (1 test)
+[12.693s] xmllint       =  12.33 sec*proc (1 test)
+[12.693s] 
+[12.693s] Total Test time (real) =  12.66 sec
+[12.693s] 
+[12.693s] The following tests FAILED:
+[12.693s] 	[0;31m  2 - lint_cmake (Failed)[0;0m
+[12.693s] 	[0;31m  3 - uncrustify (Failed)[0;0m
+[12.693s] 	[0;31m  4 - xmllint (Failed)[0;0m
+[12.695s] Errors while running CTest
+[12.695s] Output from these tests are in: /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/Testing/Temporary/LastTest.log
+[12.695s] Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+[12.697s] Invoked command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller' returned '8': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process

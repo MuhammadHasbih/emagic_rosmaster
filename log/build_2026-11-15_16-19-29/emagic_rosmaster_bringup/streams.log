@@ -1,0 +1,21 @@
+[0.015s] Invoking command in '/home/hasbih/emagic_rosmaster/build/emagic_rosmaster_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hasbih/emagic_rosmaster/emagic_rosmaster_bringup -DCMAKE_INSTALL_PREFIX=/home/hasbih/emagic_rosmaster/install/emagic_rosmaster_bringup
+[0.056s] -- The C compiler identification is GNU 13.3.0
+[0.098s] -- The CXX compiler identification is GNU 13.3.0
+[0.112s] -- Detecting C compiler ABI info
+[0.175s] -- Detecting C compiler ABI info - done
+[0.180s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.181s] -- Detecting C compile features
+[0.181s] -- Detecting C compile features - done
+[0.187s] -- Detecting CXX compiler ABI info
+[0.258s] -- Detecting CXX compiler ABI info - done
+[0.263s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.264s] -- Detecting CXX compile features
+[0.264s] -- Detecting CXX compile features - done
+[0.266s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.366s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.439s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.508s] -- Added test 'lint_cmake' to check CMake code style
+[0.508s] -- Added test 'xmllint' to check XML markup files
+[0.509s] -- Configuring done (0.5s)
+[0.512s] -- Generating done (0.0s)
+[0.513s] -- Build files have been written to: /home/hasbih/emagic_rosmaster/build/emagic_rosmaster_bringup

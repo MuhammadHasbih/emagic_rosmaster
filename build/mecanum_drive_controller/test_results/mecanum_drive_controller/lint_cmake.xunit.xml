@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="mecanum_drive_controller.lint_cmake"
+  tests="2"
+  errors="0"
+  failures="2"
+  time="0.001"
+>
+  <testcase
+    name="whitespace/indent (CMakeLists.txt:7)"
+    classname="mecanum_drive_controller.lint_cmake"
+  >
+      <failure message="Weird indentation; use 2 spaces"/>
+  </testcase>
+  <testcase
+    name="whitespace/indent (CMakeLists.txt:8)"
+    classname="mecanum_drive_controller.lint_cmake"
+  >
+      <failure message="Weird indentation; use 2 spaces"/>
+  </testcase>
+  <system-out>Checked files:
+* CMakeLists.txt</system-out>
+</testsuite>

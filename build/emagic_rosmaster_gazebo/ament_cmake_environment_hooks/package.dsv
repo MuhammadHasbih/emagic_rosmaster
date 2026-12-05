@@ -1,0 +1,4 @@
+source;share/emagic_rosmaster_gazebo/local_setup.bash
+source;share/emagic_rosmaster_gazebo/local_setup.dsv
+source;share/emagic_rosmaster_gazebo/local_setup.sh
+source;share/emagic_rosmaster_gazebo/local_setup.zsh

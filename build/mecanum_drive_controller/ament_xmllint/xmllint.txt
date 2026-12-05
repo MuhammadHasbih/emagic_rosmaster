@@ -1,0 +1,15 @@
+-- run_test.py: invoking following command in '/home/hasbih/emagic_rosmaster/mecanum_drive_controller':
+ - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml
+
+File 'mecanum_drive_plugin.xml' is invalid:
+/home/hasbih/emagic_rosmaster/mecanum_drive_controller/mecanum_drive_plugin.xml:1: parser error : Document is empty
+
+^
+
+1 files are invalid
+File 'package.xml' is valid
+
+
+
+-- run_test.py: return code 1
+-- run_test.py: verify result file '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller/test_results/mecanum_drive_controller/xmllint.xunit.xml'

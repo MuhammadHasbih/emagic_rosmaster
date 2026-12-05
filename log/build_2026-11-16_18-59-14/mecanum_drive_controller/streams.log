@@ -1,0 +1,69 @@
+[0.013s] Invoking command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller -- -j16 -l16
+[0.105s] [ 33%] Built target mecanum_drive_controller_parameters
+[0.149s] [ 50%] [32mBuilding CXX object CMakeFiles/mecanum_drive_controller.dir/src/speed_limiter.cpp.o[0m
+[0.632s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:40:1:[m[K [01;31m[Kerror: [m[K‘[01m[KSpeedLimiter[m[K’ does not name a type
+[0.633s]    40 | [01;31m[KSpeedLimiter[m[K::SpeedLimiter(
+[0.633s]       | [01;31m[K^~~~~~~~~~~~[m[K
+[0.633s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:118:8:[m[K [01;31m[Kerror: [m[K‘[01m[KSpeedLimiter[m[K’ has not been declared
+[0.633s]   118 | double [01;31m[KSpeedLimiter[m[K::limit(double & v, double v0, double v1, double dt)
+[0.633s]       |        [01;31m[K^~~~~~~~~~~~[m[K
+[0.634s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:[m[K In function ‘[01m[Kdouble mecanum_drive_controller::[01;32m[Klimit[m[K(double&, double, double, double)[m[K’:
+[0.634s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:124:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klimit_jerk[m[K’ was not declared in this scope
+[0.634s]   124 |   [01;31m[Klimit_jerk[m[K(v, v0, v1, dt);
+[0.634s]       |   [01;31m[K^~~~~~~~~~[m[K
+[0.637s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:125:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klimit_acceleration[m[K’ was not declared in this scope
+[0.637s]   125 |   [01;31m[Klimit_acceleration[m[K(v, v0, dt);
+[0.637s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[0.638s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:126:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klimit_velocity[m[K’ was not declared in this scope; did you mean ‘[01m[Koriginal_velocity[m[K’?
+[0.638s]   126 |   [01;31m[Klimit_velocity[m[K(v);
+[0.638s]       |   [01;31m[K^~~~~~~~~~~~~~[m[K
+[0.638s]       |   [32m[Koriginal_velocity[m[K
+[0.639s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:[m[K At global scope:
+[0.639s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:139:8:[m[K [01;31m[Kerror: [m[K‘[01m[KSpeedLimiter[m[K’ has not been declared
+[0.639s]   139 | double [01;31m[KSpeedLimiter[m[K::limit_velocity(double & v)
+[0.639s]       |        [01;31m[K^~~~~~~~~~~~[m[K
+[0.641s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:[m[K In function ‘[01m[Kdouble mecanum_drive_controller::[01;32m[Klimit_velocity[m[K(double&)[m[K’:
+[0.641s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:145:7:[m[K [01;31m[Kerror: [m[K‘[01m[Khas_velocity_limits_[m[K’ was not declared in this scope
+[0.641s]   145 |   if ([01;31m[Khas_velocity_limits_[m[K)
+[0.641s]       |       [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[0.642s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:147:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kmin_velocity_[m[K’ was not declared in this scope; did you mean ‘[01m[Klimit_velocity[m[K’?
+[0.642s]   147 |     v = std::clamp(v, [01;31m[Kmin_velocity_[m[K, max_velocity_);
+[0.642s]       |                       [01;31m[K^~~~~~~~~~~~~[m[K
+[0.642s]       |                       [32m[Klimit_velocity[m[K
+[0.644s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:147:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_velocity_[m[K’ was not declared in this scope
+[0.644s]   147 |     v = std::clamp(v, min_velocity_, [01;31m[Kmax_velocity_[m[K);
+[0.644s]       |                                      [01;31m[K^~~~~~~~~~~~~[m[K
+[0.644s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:[m[K At global scope:
+[0.644s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:162:8:[m[K [01;31m[Kerror: [m[K‘[01m[KSpeedLimiter[m[K’ has not been declared
+[0.644s]   162 | double [01;31m[KSpeedLimiter[m[K::limit_acceleration(double & v, double v0, double dt)
+[0.644s]       |        [01;31m[K^~~~~~~~~~~~[m[K
+[0.646s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:[m[K In function ‘[01m[Kdouble mecanum_drive_controller::[01;32m[Klimit_acceleration[m[K(double&, double, double)[m[K’:
+[0.646s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:167:7:[m[K [01;31m[Kerror: [m[K‘[01m[Khas_acceleration_limits_[m[K’ was not declared in this scope
+[0.646s]   167 |   if ([01;31m[Khas_acceleration_limits_[m[K)
+[0.646s]       |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.647s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:170:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kmin_acceleration_[m[K’ was not declared in this scope; did you mean ‘[01m[Klimit_acceleration[m[K’?
+[0.647s]   170 |     const double dv_min = [01;31m[Kmin_acceleration_[m[K * dt;  // Min velocity change
+[0.647s]       |                           [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[0.647s]       |                           [32m[Klimit_acceleration[m[K
+[0.649s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:171:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_acceleration_[m[K’ was not declared in this scope; did you mean ‘[01m[Klimit_acceleration[m[K’?
+[0.649s]   171 |     const double dv_max = [01;31m[Kmax_acceleration_[m[K * dt;  // Max velocity change
+[0.649s]       |                           [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[0.649s]       |                           [32m[Klimit_acceleration[m[K
+[0.649s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:[m[K At global scope:
+[0.649s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:193:8:[m[K [01;31m[Kerror: [m[K‘[01m[KSpeedLimiter[m[K’ has not been declared
+[0.649s]   193 | double [01;31m[KSpeedLimiter[m[K::limit_jerk(double & v, double v0, double v1, double dt)
+[0.649s]       |        [01;31m[K^~~~~~~~~~~~[m[K
+[0.651s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:[m[K In function ‘[01m[Kdouble mecanum_drive_controller::[01;32m[Klimit_jerk[m[K(double&, double, double, double)[m[K’:
+[0.651s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:198:7:[m[K [01;31m[Kerror: [m[K‘[01m[Khas_jerk_limits_[m[K’ was not declared in this scope
+[0.651s]   198 |   if ([01;31m[Khas_jerk_limits_[m[K)
+[0.651s]       |       [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[0.652s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:206:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kmin_jerk_[m[K’ was not declared in this scope
+[0.652s]   206 |     const double da_min = [01;31m[Kmin_jerk_[m[K * dt2;  // Min acceleration change
+[0.652s]       |                           [01;31m[K^~~~~~~~~[m[K
+[0.654s] [01m[K/home/hasbih/emagic_rosmaster/mecanum_drive_controller/src/speed_limiter.cpp:207:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_jerk_[m[K’ was not declared in this scope
+[0.654s]   207 |     const double da_max = [01;31m[Kmax_jerk_[m[K * dt2;  // Max acceleration change
+[0.654s]       |                           [01;31m[K^~~~~~~~~[m[K
+[0.705s] gmake[2]: *** [CMakeFiles/mecanum_drive_controller.dir/build.make:104: CMakeFiles/mecanum_drive_controller.dir/src/speed_limiter.cpp.o] Error 1
+[0.705s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/mecanum_drive_controller.dir/all] Error 2
+[0.706s] gmake: *** [Makefile:146: all] Error 2
+[0.709s] Invoked command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller -- -j16 -l16

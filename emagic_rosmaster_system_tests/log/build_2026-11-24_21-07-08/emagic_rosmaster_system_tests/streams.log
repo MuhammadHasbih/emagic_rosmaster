@@ -1,0 +1,46 @@
+[0.013s] Invoking command in '/home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests/build/emagic_rosmaster_system_tests': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests -DCMAKE_INSTALL_PREFIX=/home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests/install/emagic_rosmaster_system_tests
+[0.149s] -- The C compiler identification is GNU 13.3.0
+[0.253s] -- The CXX compiler identification is GNU 13.3.0
+[0.275s] -- Detecting C compiler ABI info
+[0.368s] -- Detecting C compiler ABI info - done
+[0.374s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.374s] -- Detecting C compile features
+[0.374s] -- Detecting C compile features - done
+[0.385s] -- Detecting CXX compiler ABI info
+[0.478s] -- Detecting CXX compiler ABI info - done
+[0.484s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.484s] -- Detecting CXX compile features
+[0.485s] -- Detecting CXX compile features - done
+[0.494s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.621s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.734s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.786s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.805s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.827s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.847s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.929s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.934s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.034s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.051s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.069s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.147s] -- Found rclcpp_action: 28.1.22 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.195s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.236s] [31mCMake Error at CMakeLists.txt:15 (find_package):
+[1.236s]   By not providing "Findemagic_rosmaster_msgs.cmake" in CMAKE_MODULE_PATH
+[1.236s]   this project has asked CMake to find a package configuration file provided
+[1.236s]   by "emagic_rosmaster_msgs", but CMake did not find one.
+[1.237s] 
+[1.237s]   Could not find a package configuration file provided by
+[1.237s]   "emagic_rosmaster_msgs" with any of the following names:
+[1.237s] 
+[1.237s]     emagic_rosmaster_msgsConfig.cmake
+[1.237s]     emagic_rosmaster_msgs-config.cmake
+[1.237s] 
+[1.237s]   Add the installation prefix of "emagic_rosmaster_msgs" to CMAKE_PREFIX_PATH
+[1.237s]   or set "emagic_rosmaster_msgs_DIR" to a directory containing one of the
+[1.237s]   above files.  If "emagic_rosmaster_msgs" provides a separate development
+[1.237s]   package or SDK, be sure it has been installed.
+[1.237s] 
+[1.237s] [0m
+[1.237s] -- Configuring incomplete, errors occurred!
+[1.244s] Invoked command in '/home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests/build/emagic_rosmaster_system_tests' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests -DCMAKE_INSTALL_PREFIX=/home/hasbih/emagic_rosmaster/emagic_rosmaster_system_tests/install/emagic_rosmaster_system_tests

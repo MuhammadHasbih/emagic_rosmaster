@@ -1,0 +1,43 @@
+[0.008s] Invoking command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller -- -j16 -l16
+[0.063s] [ 33%] Built target mecanum_drive_controller_parameters
+[0.097s] [ 66%] Building CXX object CMakeFiles/mecanum_drive_controller.dir/src/speed_limiter.cpp.o
+[0.097s] [ 66%] Building CXX object CMakeFiles/mecanum_drive_controller.dir/src/mecanum_drive_controller.cpp.o
+[8.031s] [ 83%] Linking CXX shared library libmecanum_drive_controller.so
+[8.486s] [100%] Built target mecanum_drive_controller
+[8.495s] Invoked command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller -- -j16 -l16
+[8.505s] Invoking command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller
+[8.512s] -- Install configuration: ""
+[8.512s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/include/mecanum_drive_controller
+[8.512s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller_parameters.hpp
+[8.513s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/mecanum_drive_plugin.xml
+[8.513s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/include/mecanum_drive_controller
+[8.513s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller
+[8.513s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller/mecanum_drive_controller.hpp
+[8.513s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller/visibility_control.h
+[8.513s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller/speed_limiter.hpp
+[8.513s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/include/mecanum_drive_controller/mecanum_drive_controller/odometry.hpp
+[8.513s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/lib/libmecanum_drive_controller.so
+[8.519s] -- Set non-toolchain portion of runtime path of "/home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/lib/libmecanum_drive_controller.so" to ""
+[8.519s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/environment/library_path.sh
+[8.519s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/environment/library_path.dsv
+[8.519s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/ament_index/resource_index/package_run_dependencies/mecanum_drive_controller
+[8.519s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/ament_index/resource_index/parent_prefix_path/mecanum_drive_controller
+[8.519s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/environment/ament_prefix_path.sh
+[8.519s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/environment/ament_prefix_path.dsv
+[8.519s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/environment/path.sh
+[8.520s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/environment/path.dsv
+[8.520s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/local_setup.bash
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/local_setup.sh
+[8.520s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/local_setup.zsh
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/local_setup.dsv
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/package.dsv
+[8.520s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/ament_index/resource_index/packages/mecanum_drive_controller
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/ament_index/resource_index/controller_interface__pluginlib__plugin/mecanum_drive_controller
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport.cmake
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport-noconfig.cmake
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/cmake/ament_cmake_export_targets-extras.cmake
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/cmake/mecanum_drive_controllerConfig.cmake
+[8.520s] -- Up-to-date: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/cmake/mecanum_drive_controllerConfig-version.cmake
+[8.520s] -- Installing: /home/hasbih/emagic_rosmaster/install/mecanum_drive_controller/share/mecanum_drive_controller/package.xml
+[8.522s] Invoked command in '/home/hasbih/emagic_rosmaster/build/mecanum_drive_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hasbih/emagic_rosmaster/build/mecanum_drive_controller

@@ -1,0 +1,108 @@
+[0.062s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '--packages-select', 'emagic_rosmaster_system_tests', '--names-only']
+[0.062s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['emagic_rosmaster_system_tests'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=True, paths_only=False, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x71ee63ba6330>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x71ee63ba4dd0>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x71ee63ba4dd0>>, mixin_verb=('list',))
+[0.084s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.084s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.084s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.084s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.084s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.084s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.084s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hasbih/emagic_rosmaster'
+[0.084s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.085s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.085s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.085s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.085s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.085s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.085s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.085s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.085s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extensions ['ignore', 'ignore_ament_install']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extension 'ignore'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extension 'ignore_ament_install'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extensions ['colcon_pkg']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extension 'colcon_pkg'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extensions ['colcon_meta']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extension 'colcon_meta'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extensions ['ros']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extension 'ros'
+[0.100s] DEBUG:colcon.colcon_core.package_identification:Failed to parse potential ROS package manifest in'emagic_rosmaster': Error(s) in package 'emagic_rosmaster/package.xml':
+The manifest contains invalid XML:
+mismatched tag: line 26, column 2
+[0.100s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extensions ['cmake', 'python']
+[0.100s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extension 'cmake'
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster) by extension 'python'
+[0.101s] DEBUG:colcon.colcon_core.package_identification:Package 'emagic_rosmaster' with type 'cmake' and name 'emagic_rosmaster'
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extension 'ignore'
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extension 'ignore_ament_install'
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extensions ['colcon_pkg']
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extension 'colcon_pkg'
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extensions ['colcon_meta']
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extension 'colcon_meta'
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extensions ['ros']
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_bringup) by extension 'ros'
+[0.102s] DEBUG:colcon.colcon_core.package_identification:Package 'emagic_rosmaster_bringup' with type 'ros.ament_cmake' and name 'emagic_rosmaster_bringup'
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extensions ['ignore', 'ignore_ament_install']
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extension 'ignore'
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extension 'ignore_ament_install'
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extensions ['colcon_pkg']
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extension 'colcon_pkg'
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extensions ['colcon_meta']
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extension 'colcon_meta'
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extensions ['ros']
+[0.102s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_description) by extension 'ros'
+[0.104s] DEBUG:colcon.colcon_core.package_identification:Package 'emagic_rosmaster_description' with type 'ros.ament_cmake' and name 'emagic_rosmaster_description'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extension 'ignore_ament_install'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extensions ['colcon_pkg']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extension 'colcon_pkg'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extensions ['colcon_meta']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extension 'colcon_meta'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extensions ['ros']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_gazebo) by extension 'ros'
+[0.105s] DEBUG:colcon.colcon_core.package_identification:Package 'emagic_rosmaster_gazebo' with type 'ros.ament_cmake' and name 'emagic_rosmaster_gazebo'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extensions ['ignore', 'ignore_ament_install']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extension 'ignore'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extension 'ignore_ament_install'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extensions ['colcon_pkg']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extension 'colcon_pkg'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extensions ['colcon_meta']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extension 'colcon_meta'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extensions ['ros']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(emagic_rosmaster_system_tests) by extension 'ros'
+[0.106s] DEBUG:colcon.colcon_core.package_identification:Package 'emagic_rosmaster_system_tests' with type 'ros.ament_cmake' and name 'emagic_rosmaster_system_tests'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extension 'ignore'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extension 'ignore_ament_install'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extensions ['colcon_pkg']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extension 'colcon_pkg'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extensions ['colcon_meta']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extension 'colcon_meta'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extensions ['ros']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(mecanum_drive_controller) by extension 'ros'
+[0.107s] DEBUG:colcon.colcon_core.package_identification:Package 'mecanum_drive_controller' with type 'ros.ament_cmake' and name 'mecanum_drive_controller'
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.120s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'emagic_rosmaster' in 'emagic_rosmaster'
+[0.120s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'emagic_rosmaster_bringup' in 'emagic_rosmaster_bringup'
+[0.120s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'emagic_rosmaster_description' in 'emagic_rosmaster_description'
+[0.120s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'emagic_rosmaster_gazebo' in 'emagic_rosmaster_gazebo'
+[0.120s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'mecanum_drive_controller' in 'mecanum_drive_controller'

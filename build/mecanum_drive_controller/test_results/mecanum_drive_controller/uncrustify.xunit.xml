@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="mecanum_drive_controller.uncrustify"
+  tests="9"
+  failures="6"
+  errors="0"
+  time="0.032"
+>
+  <testcase
+    name="include/mecanum_drive_controller/mecanum_drive_controller.hpp"
+    classname="mecanum_drive_controller.uncrustify"
+  >
+      <failure message="Diff with 25 lines"><![CDATA[--- include/mecanum_drive_controller/mecanum_drive_controller.hpp
++++ include/mecanum_drive_controller/mecanum_drive_controller.hpp.uncrustify
+@@ -173 +173 @@
+-      : feedback(std::cref(feedback_handle)),
++    : feedback(std::cref(feedback_handle)),
+@@ -175,3 +175,3 @@
+-   {
+-   }
+-};
++    {
++    }
++  };
+@@ -210 +210 @@
+-    realtime_odometry_publisher_ = nullptr;
++  realtime_odometry_publisher_ = nullptr;
+@@ -213 +213,2 @@
+-  std::shared_ptr<rclcpp::Publisher<tf2_msgs::msg::TFMessage>> odometry_transform_publisher_ = nullptr;
++  std::shared_ptr<rclcpp::Publisher<tf2_msgs::msg::TFMessage>> odometry_transform_publisher_ =
++    nullptr;
+@@ -215 +216 @@
+-    realtime_odometry_transform_publisher_ = nullptr;
++  realtime_odometry_transform_publisher_ = nullptr;
+@@ -264 +265 @@
+-#endif  // MECANUM_DRIVE_CONTROLLER__MECANUM_DRIVE_CONTROLLER_HPP_+#endif  // MECANUM_DRIVE_CONTROLLER__MECANUM_DRIVE_CONTROLLER_HPP_
+]]></failure>
+  </testcase>
+  <testcase
+    name="include/mecanum_drive_controller/odometry.hpp"
+    classname="mecanum_drive_controller.uncrustify"
+  >
+      <failure message="Diff with 18 lines"><![CDATA[--- include/mecanum_drive_controller/odometry.hpp
++++ include/mecanum_drive_controller/odometry.hpp.uncrustify
+@@ -86,6 +86,6 @@
+-  double getX() const { return x_; }
+-  double getY() const { return y_; }
+-  double getHeading() const { return heading_; }
+-  double getLinearX() const { return linear_x_; }
+-  double getLinearY() const { return linear_y_; }
+-  double getAngular() const { return angular_; }
++  double getX() const {return x_;}
++  double getY() const {return y_;}
++  double getHeading() const {return heading_;}
++  double getLinearX() const {return linear_x_;}
++  double getLinearY() const {return linear_y_;}
++  double getAngular() const {return angular_;}
+@@ -180 +180 @@
+-#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_+#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_
+]]></failure>
+  </testcase>
+  <testcase
+    name="include/mecanum_drive_controller/speed_limiter.hpp"
+    classname="mecanum_drive_controller.uncrustify"
+  >
+      <failure message="Diff with 18 lines"><![CDATA[--- include/mecanum_drive_controller/speed_limiter.hpp
++++ include/mecanum_drive_controller/speed_limiter.hpp.uncrustify
+@@ -86,6 +86,6 @@
+-  double getX() const { return x_; }
+-  double getY() const { return y_; }
+-  double getHeading() const { return heading_; }
+-  double getLinearX() const { return linear_x_; }
+-  double getLinearY() const { return linear_y_; }
+-  double getAngular() const { return angular_; }
++  double getX() const {return x_;}
++  double getY() const {return y_;}
++  double getHeading() const {return heading_;}
++  double getLinearX() const {return linear_x_;}
++  double getLinearY() const {return linear_y_;}
++  double getAngular() const {return angular_;}
+@@ -180 +180 @@
+-#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_+#endif  // MECANUM_DRIVE_CONTROLLER__ODOMETRY_HPP_
+]]></failure>
+  </testcase>
+  <testcase
+    name="include/mecanum_drive_controller/visibility_control.h"
+    classname="mecanum_drive_controller.uncrustify"
+  >
+      <failure message="Diff with 5 lines"><![CDATA[--- include/mecanum_drive_controller/visibility_control.h
++++ include/mecanum_drive_controller/visibility_control.h.uncrustify
+@@ -50 +50 @@
+-#endif  // MECANUM_DRIVE_CONTROLLER__VISIBILITY_CONTROL_H_+#endif  // MECANUM_DRIVE_CONTROLLER__VISIBILITY_CONTROL_H_
+]]></failure>
+  </testcase>
+  <testcase
+    name="src/mecanum_drive_controller.cpp"
+    classname="mecanum_drive_controller.uncrustify"/>
+  <testcase
+    name="src/odometry.cpp"
+    classname="mecanum_drive_controller.uncrustify"
+  >
+      <failure message="Diff with 41 lines"><![CDATA[--- src/odometry.cpp
++++ src/odometry.cpp.uncrustify
+@@ -89,2 +89 @@
+-  if (dt < 0.0001)
+-  {
++  if (dt < 0.0001) {
+@@ -150,3 +149,3 @@
+-                          front_right_wheel_radius_ * front_right_vel +
+-                          back_left_wheel_radius_ * back_left_vel +
+-                          back_right_wheel_radius_ * back_right_vel) * 0.25;
++    front_right_wheel_radius_ * front_right_vel +
++    back_left_wheel_radius_ * back_left_vel +
++    back_right_wheel_radius_ * back_right_vel) * 0.25;
+@@ -156,3 +155,3 @@
+-                          front_right_wheel_radius_ * front_right_vel +
+-                          back_left_wheel_radius_ * back_left_vel -
+-                          back_right_wheel_radius_ * back_right_vel) * 0.25;
++    front_right_wheel_radius_ * front_right_vel +
++    back_left_wheel_radius_ * back_left_vel -
++    back_right_wheel_radius_ * back_right_vel) * 0.25;
+@@ -162,4 +161,4 @@
+-                         front_right_wheel_radius_ * front_right_vel -
+-                         back_left_wheel_radius_ * back_left_vel +
+-                         back_right_wheel_radius_ * back_right_vel) /
+-                        (4.0 * (L + W));
++    front_right_wheel_radius_ * front_right_vel -
++    back_left_wheel_radius_ * back_left_vel +
++    back_right_wheel_radius_ * back_right_vel) /
++    (4.0 * (L + W));
+@@ -286,2 +285 @@
+-  if (fabs(angular) < 1e-6)
+-  {
++  if (fabs(angular) < 1e-6) {
+@@ -289,3 +287 @@
+-  }
+-  else
+-  {
++  } else {
+@@ -316 +312 @@
+-}  // namespace mecanum_drive_controller+}  // namespace mecanum_drive_controller
+]]></failure>
+  </testcase>
+  <testcase
+    name="src/speed_limiter.cpp"
+    classname="mecanum_drive_controller.uncrustify"
+  >
+      <failure message="Diff with 56 lines"><![CDATA[--- src/speed_limiter.cpp
++++ src/speed_limiter.cpp.uncrustify
+@@ -61,2 +61 @@
+-  if (has_velocity_limits_)
+-  {
++  if (has_velocity_limits_) {
+@@ -64,2 +63 @@
+-    if (std::isnan(max_velocity_))
+-    {
++    if (std::isnan(max_velocity_)) {
+@@ -70,2 +68 @@
+-    if (std::isnan(min_velocity_))
+-    {
++    if (std::isnan(min_velocity_)) {
+@@ -77,2 +74 @@
+-  if (has_acceleration_limits_)
+-  {
++  if (has_acceleration_limits_) {
+@@ -80,3 +76,3 @@
+-    if (std::isnan(max_acceleration_))
+-    {
+-      throw std::runtime_error("Cannot apply acceleration limits if max_acceleration is not specified");
++    if (std::isnan(max_acceleration_)) {
++      throw std::runtime_error(
++          "Cannot apply acceleration limits if max_acceleration is not specified");
+@@ -86,2 +82 @@
+-    if (std::isnan(min_acceleration_))
+-    {
++    if (std::isnan(min_acceleration_)) {
+@@ -93,2 +88 @@
+-  if (has_jerk_limits_)
+-  {
++  if (has_jerk_limits_) {
+@@ -96,2 +90 @@
+-    if (std::isnan(max_jerk_))
+-    {
++    if (std::isnan(max_jerk_)) {
+@@ -102,2 +95 @@
+-    if (std::isnan(min_jerk_))
+-    {
++    if (std::isnan(min_jerk_)) {
+@@ -145,2 +137 @@
+-  if (has_velocity_limits_)
+-  {
++  if (has_velocity_limits_) {
+@@ -167,2 +158 @@
+-  if (has_acceleration_limits_)
+-  {
++  if (has_acceleration_limits_) {
+@@ -198,2 +188 @@
+-  if (has_jerk_limits_)
+-  {
++  if (has_jerk_limits_) {
+@@ -220 +209 @@
+-}  // namespace mecanum_drive_controller+}  // namespace mecanum_drive_controller
+]]></failure>
+  </testcase>
+  <testcase
+    name="test/test_load_mecanum_drive_controller.cpp"
+    classname="mecanum_drive_controller.uncrustify"/>
+  <testcase
+    name="test/test_mecanum_drive_controller.cpp"
+    classname="mecanum_drive_controller.uncrustify"/>
+  <system-out>Checked files:
+* include/mecanum_drive_controller/mecanum_drive_controller.hpp
+* include/mecanum_drive_controller/odometry.hpp
+* include/mecanum_drive_controller/speed_limiter.hpp
+* include/mecanum_drive_controller/visibility_control.h
+* src/mecanum_drive_controller.cpp
+* src/odometry.cpp
+* src/speed_limiter.cpp
+* test/test_load_mecanum_drive_controller.cpp
+* test/test_mecanum_drive_controller.cpp</system-out>
+</testsuite>
