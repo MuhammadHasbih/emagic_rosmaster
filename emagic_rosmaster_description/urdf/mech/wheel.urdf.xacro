@@ -6,7 +6,7 @@
   <xacro:property name="wheel_separation" value="0.37" />  <!-- Jarak antara roda kiri dan roda kanan (16,9 cm) -->
   <xacro:property name="wheel_width" value="0.028" />     <!-- Ketebalan/lebar roda dalam meter (3,04 cm) -->
   <xacro:property name="wheel_mass" value="0.030" />          <!-- Massa satu roda dalam kilogram (9,1 kg) -->
-  <xacro:property name="wheel_xoff" value="0.60" />         <!-- Jarak offset posisi roda terhadap sumbu X dari pusat robot (8 cm) -->
+  <xacro:property name="wheel_xoff" value="0.1" />        <!-- Jarak offset posisi roda terhadap sumbu X dari pusat robot (8 cm) -->
   <xacro:property name="wheel_yoff" value="-0.00" />        <!-- Jarak offset tambahan posisi roda terhadap sumbu Y (-1 cm) -->
 
   <!-- === DEFINISI MAKRO INERSIA BOLA (HELPER MACRO) === -->
@@ -30,10 +30,10 @@
       
       <!-- Bagian Visual (Apa yang terlihat di layar simulasi/RViz) -->
       <visual>
-        <origin xyz="0 0 0" rpy="${pi/2} 0 0"/> <!-- Posisi pusat dan rotasi 90 derajat (pi/2) pada sumbu Roll agar roda berdiri tegak -->
+        <origin xyz="0 0 0" rpy="0 ${pi/2} ${pi}"/> <!-- Roda berdiri tegak dan mesh diberi yaw 90 derajat pada sumbu Z -->
         <geometry>
           <!-- Memanggil file model 3D (.STL) sesuai sisi (kiri/kanan) dari folder package robot -->
-          <mesh filename="file://$(find emagic_rosmaster_description)/meshes/rosmaster_x3/visual/wheel.stl"/>
+          <mesh filename="file://$(find emagic_rosmaster_description)/meshes/rosmaster_x3/visual/${side}_wheel.stl"/>
         </geometry>
         <material name="dark_gray"> <!-- Memberikan nama warna abu-abu gelap -->
           <color rgba="0.2 0.2 0.2 1.0"/> <!-- Kode warna RGBA (Merah, Hijau, Biru, Transparansi/Alpha) -->
@@ -63,7 +63,7 @@
 
     <!-- 2. JOINT: Mendefinisikan sambungan/engsel antara badan robot dan roda -->
     <joint name="${prefix}${side}_wheel_joint" type="continuous"> <!-- Tipe 'continuous' berarti bisa berputar 360 derajat terus-menerus -->
-      <axis xyz="0 1 0"/> <!-- Roda berputar mengelilingi sumbu Y (maju dan mundur) -->
+      <axis xyz="0 1 0"/> <!-- Poros roda sejajar sumbu Y setelah geometri diputar 90 derajat -->
       <parent link="${prefix}base_link"/> <!-- Induk sambungan adalah badan utama robot (base_link) -->
       <child link="${prefix}${side}_wheel_link"/> <!-- Anak sambungan adalah roda ini sendiri -->
       <!-- Menentukan posisi pemasangan roda pada badan robot menggunakan pengali x_reflect (depan/belakang) dan y_reflect (kiri/kanan) -->

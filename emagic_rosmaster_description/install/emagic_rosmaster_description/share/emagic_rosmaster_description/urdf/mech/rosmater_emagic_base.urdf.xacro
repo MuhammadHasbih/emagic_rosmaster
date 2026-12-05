@@ -1,0 +1,83 @@
+<?xml version="1.0"?> <!-- Mendefinisikan versi standar dokumen XML -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro"> <!-- Tag utama deskripsi robot ROS dengan dukungan fitur makro Xacro -->
+
+  <!-- === DEKLARASI PROPERTI DIMENSI & MASSA BADAN ROBOT === -->
+  <xacro:property name="total_width" value="0.37" />     <!-- Y Lebar total keseluruhan robot termasuk roda (19,94 cm) -->
+  <xacro:property name="wheel_width" value="0.028" />      <!-- Lebar satu buah roda (3,04 cm) -->
+  <xacro:property name="wheel_radius" value="0.034" />     <!-- Jari-jari roda (3,25 cm) -->
+  <xacro:property name="total_height" value="0.55" />    <!-- Z Tinggi total keseluruhan robot dari lantai ke puncak (26,225 cm) -->
+  <xacro:property name="base_length" value="0.3" />       <!-- X Panjang fisik total sasis/badan robot (30 cm) -->
+  <xacro:property name="centered_length" value="0.238" />   <!-- Panjang bagian simetris/tengah sasis untuk acuan titik pusat (23,8 cm) -->
+  
+  <!-- Perhitungan otomatis dimensi kotak tabrakan (collision box) dan titik pusatnya -->
+  <xacro:property name="base_x_offset" value="${(centered_length - base_length) / 2}" /> <!-- Pergeseran titik tengah sasis pada sumbu X (-0,031 m / mundur 3,1 cm) -->
+  <xacro:property name="base_size_x" value="${base_length}" />                           <!-- Panjang kotak sasis pada sumbu X (0,300 m) -->
+  <xacro:property name="base_size_y" value="${total_width - (2 * wheel_width)}" />       <!-- Lebar badan sasis murni tanpa dikurangi lebar kedua roda (0,1386 m) -->
+  <xacro:property name="base_size_z" value="${total_height - (2 * wheel_width)}" />     <!-- Tinggi badan sasis dikurangi diameter roda (0,19725 m) -->
+  <xacro:property name="base_mass" value="20.0" />                                        <!-- Massa total badan utama robot dalam kilogram (4,6 kg) -->
+
+  <!-- === DEFINISI MAKRO BADAN UTAMA ROSMASTER X3 === -->
+  <xacro:macro name="rosmaster_emagic_base" params="prefix"> <!-- Makro dengan parameter 'prefix' untuk penamaan unik jika ada multi-robot -->
+    
+    <!-- 1. BASE FOOTPRINT: Link bayangan tepat di permukaan lantai (Z = 0) -->
+    <link name="${prefix}base_footprint"/> <!-- Berfungsi sebagai titik proyeksi posisi 2D robot di atas peta/lantai -->
+
+    <!-- 2. BASE LINK: Struktur fisik utama sasis robot -->
+    <link name="${prefix}base_link">
+      
+      <!-- Bagian Visual (Model 3D yang dirender di layar RViz) -->
+      <visual>
+          <geometry>
+              <!-- Memuat file desain 3D (.STL) sasis Rosmaster X3 dari direktori package -->
+              <mesh filename="file://$(find emagic_rosmaster_description)/meshes/rosmaster_x3/visual/base.stl"/>
+          </geometry>
+          <material name="green"> <!-- Mendefinisikan warna hijau untuk sasis -->
+            <color rgba="0 0.7 0 1"/> <!-- Kode warna RGBA: Hijau terang (Green = 0.7) tanpa transparansi (Alpha = 1) -->
+          </material>
+          <origin xyz="0 0 0" rpy="0 0 0"/> <!-- Titik pusat model 3D berada tepat di titik asal base_link -->
+      </visual>
+
+      <!-- Bagian Collision (Bentuk kotak sederhana untuk deteksi tabrakan di simulasi) -->
+      <collision>
+          <geometry>
+              <!-- Menggunakan bentuk balok/kotak sederhana agar perhitungan fisika tabrakan lebih cepat -->
+              <box size="${base_size_x} ${base_size_y} ${base_size_z}"/>
+          </geometry>
+          <!-- Menempatkan posisi kotak tabrakan agar sejajar dengan bentuk asli file .STL -->
+          <origin xyz="${base_x_offset} 0 ${base_size_z/2 + wheel_radius/4}" rpy="0 0 0"/>
+      </collision>
+
+      <!-- Bagian Inertial (Properti massa dan distribusi beban untuk simulasi fisika) -->
+      <inertial>
+          <!-- Titik pusat gravitasi (Center of Mass) disamakan dengan titik tengah kotak collision -->
+          <origin xyz="${base_x_offset} 0 ${base_size_z/2 + wheel_radius/4}" rpy="0 0 0"/>
+          <mass value="${base_mass}"/> <!-- Mengambil nilai massa sasis (4,6 kg) -->
+          <!-- Rumus matriks momen inersia standar untuk benda berbentuk balok/kotak pejal -->
+          <inertia
+              ixx="${(1/12) * base_mass * ((base_size_y * base_size_y) + (base_size_z * base_size_z))}" ixy="0.0" ixz="0.0"
+              iyy="${(1/12) * base_mass * ((base_size_x * base_size_x) + (base_size_z * base_size_z))}" iyz="0.0"
+              izz="${(1/12) * base_mass * ((base_size_x * base_size_x) + (base_size_y * base_size_y))}"/>
+      </inertial>
+    </link>
+
+    <!-- 3. GAZEBO: Pengaturan warna material khusus untuk simulator fisika Gazebo -->
+    <gazebo reference="${prefix}base_link"> <!-- Menerapkan pengaturan warna di bawah ini ke base_link -->
+      <visual>
+          <material>
+              <ambient>0 0.7 0 1</ambient>   <!-- Warna pantulan cahaya lingkungan (hijau) -->
+              <diffuse>0 0.7 0 1</diffuse>   <!-- Warna permukaan utama saat terkena cahaya langsung (hijau) -->
+              <specular>0 0.7 0 1</specular> <!-- Warna kilauan cahaya (hijau) -->
+          </material>
+      </visual>
+    </gazebo>
+
+    <!-- 4. BASE JOINT: Sambungan kaku antara titik lantai (base_footprint) dan pusat roda/sasis (base_link) -->
+    <joint name="${prefix}base_joint" type="fixed"> <!-- Tipe 'fixed' berarti sambungan mati/tidak bergerak -->
+      <parent link="${prefix}base_footprint"/> <!-- Induk berada di permukaan lantai -->
+      <child link="${prefix}base_link"/>       <!-- Anak berada di pusat sumbu roda -->
+      <!-- Mengangkat posisi base_link ke atas sumbu Z setinggi jari-jari roda (wheel_radius) agar roda menyentuh lantai dengan pas -->
+      <origin xyz="0 0 ${wheel_radius}" rpy="0 0 0"/>
+    </joint>
+
+  </xacro:macro> <!-- Akhir dari definisi makro badan utama robot -->
+</robot> <!-- Akhir dari dokumen deskripsi robot -->

@@ -3,7 +3,7 @@
 
     <xacro:property name="M_PI" value="3.1415926535897931" />
 
-    <xacro:arg name="robot_name" default="rosmaster_x3"/>
+    <xacro:arg name="robot_name" default="rosmaster_e"/>
     <xacro:arg name="prefix" default=""/>
     <xacro:arg name="use_gazebo" default="false"/>
 
@@ -13,7 +13,7 @@
     <xacro:include filename="$(find emagic_rosmaster_description)/urdf/sensors/lidar.urdf.xacro"/>
     <xacro:include filename="$(find emagic_rosmaster_description)/urdf/sensors/imu.urdf.xacro"/>
 
-    <xacro:rosmaster_e_base prefix="$(arg prefix)"/>
+    <xacro:rosmaster_emagic_base prefix="$(arg prefix)"/>
 
     <xacro:wheel
       prefix="$(arg prefix)"

@@ -17,7 +17,7 @@
   <xacro:property name="base_mass" value="20.0" />                                        <!-- Massa total badan utama robot dalam kilogram (4,6 kg) -->
 
   <!-- === DEFINISI MAKRO BADAN UTAMA ROSMASTER X3 === -->
-  <xacro:macro name="rosmaster_x3_base" params="prefix"> <!-- Makro dengan parameter 'prefix' untuk penamaan unik jika ada multi-robot -->
+  <xacro:macro name="rosmaster_emagic_base" params="prefix"> <!-- Makro dengan parameter 'prefix' untuk penamaan unik jika ada multi-robot -->
     
     <!-- 1. BASE FOOTPRINT: Link bayangan tepat di permukaan lantai (Z = 0) -->
     <link name="${prefix}base_footprint"/> <!-- Berfungsi sebagai titik proyeksi posisi 2D robot di atas peta/lantai -->
