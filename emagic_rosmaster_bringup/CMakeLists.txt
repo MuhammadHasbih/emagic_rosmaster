@@ -16,6 +16,10 @@ install (
   DESTINATION share/${PROJECT_NAME}
 )
 
+install(PROGRAMS scripts/rosmaster_e_keyboard.sh
+  DESTINATION lib/${PROJECT_NAME}
+  RENAME rosmaster_e_keyboard
+)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)

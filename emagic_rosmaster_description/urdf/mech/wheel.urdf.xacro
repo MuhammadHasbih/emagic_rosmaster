@@ -3,7 +3,7 @@
 
   <!-- === DEKLARASI VARIABEL / KONSTANTA (PROPERTIES) === -->
   <xacro:property name="wheel_radius" value="0.034" />     <!-- Jari-jari roda dalam meter (3,25 cm) -->
-  <xacro:property name="wheel_separation" value="0.37" />  <!-- Jarak antara roda kiri dan roda kanan (16,9 cm) -->
+  <xacro:property name="wheel_separation" value="0.340"/> <!-- 310 mm chassis + 28 mm wheel + 2 mm clearance -->
   <xacro:property name="wheel_width" value="0.028" />     <!-- Ketebalan/lebar roda dalam meter (3,04 cm) -->
   <xacro:property name="wheel_mass" value="0.030" />          <!-- Massa satu roda dalam kilogram (9,1 kg) -->
   <xacro:property name="wheel_xoff" value="0.1" />        <!-- Jarak offset posisi roda terhadap sumbu X dari pusat robot (8 cm) -->
@@ -30,10 +30,12 @@
       
       <!-- Bagian Visual (Apa yang terlihat di layar simulasi/RViz) -->
       <visual>
-        <origin xyz="0 0 0" rpy="0 ${pi/2} ${pi}"/> <!-- Roda berdiri tegak dan mesh diberi yaw 90 derajat pada sumbu Z -->
+        <!-- The mesh axle is Z, and the mesh starts at one face of the wheel. -->
+        <origin xyz="0 ${-y_reflect * wheel_width / 2} 0" rpy="${-y_reflect * pi / 2} 0 0"/>
         <geometry>
           <!-- Memanggil file model 3D (.STL) sesuai sisi (kiri/kanan) dari folder package robot -->
-          <mesh filename="file://$(find emagic_rosmaster_description)/meshes/rosmaster_x3/visual/${side}_wheel.stl"/>
+          <mesh filename="file://$(find emagic_rosmaster_description)/meshes/rosmaster_x3/visual/${side}_wheel.stl"
+                scale="0.001 0.001 0.001"/>
         </geometry>
         <material name="dark_gray"> <!-- Memberikan nama warna abu-abu gelap -->
           <color rgba="0.2 0.2 0.2 1.0"/> <!-- Kode warna RGBA (Merah, Hijau, Biru, Transparansi/Alpha) -->
@@ -72,14 +74,8 @@
 
     <!-- 3. GAZEBO: Pengaturan khusus untuk simulator fisika Gazebo -->
     <gazebo reference="${prefix}${side}_wheel_link"> <!-- Menerapkan pengaturan ini ke link roda di atas -->
-      <surface>
-        <friction>
-          <ode> <!-- Pengaturan mesin fisika ODE (Open Dynamics Engine) -->
-              <mu>1.0</mu>  <!-- Koefisien gesek arah utama (maju/mundur) tinggi agar roda mencengkeram lantai -->
-              <mu2>0.0</mu2> <!-- Koefisien gesek arah menyamping nol (0) untuk mensimulasikan sifat roda Mecanum yang bisa bergeser ke samping -->
-          </ode>
-        </friction>
-      </surface>
+      <mu1>1.0</mu1>
+      <mu2>1.0</mu2>
       <visual> <!-- Pengaturan pencahayaan material khusus saat dirender di Gazebo -->
           <material>
               <ambient>0.2 0.2 0.2 1.0</ambient>   <!-- Warna pantulan cahaya lingkungan -->

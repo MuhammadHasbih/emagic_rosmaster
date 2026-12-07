@@ -47,7 +47,7 @@ def generate_launch_description():
     default_world_file = 'empty.world'
     gazebo_worlds_path = 'worlds'
     ros_gz_bridge_config_file_path = 'config/ros_gz_bridge.yaml'
-    rviz_config_filename = 'yahboom_rosmaster_gazebo_sim.rviz'
+    rviz_config_filename = 'emagic_rosmaster_gazebo_sim.rviz'
 
     # Set the path to different files and folders
     pkg_ros_gz_sim = FindPackageShare(package='ros_gz_sim').find('ros_gz_sim')
@@ -185,6 +185,7 @@ def generate_launch_description():
         ]),
         launch_arguments={
             'enable_odom_tf': enable_odom_tf,
+            'robot_name': robot_name,
             'jsp_gui': jsp_gui,
             'rviz_config_file': rviz_config_file,
             'use_rviz': use_rviz,
@@ -200,6 +201,7 @@ def generate_launch_description():
             os.path.join(pkg_share_bringup, 'launch', 'load_ros2_controllers.launch.py')
         ]),
         launch_arguments={
+            'robot_name': robot_name,
             'use_sim_time': use_sim_time
         }.items(),
         condition=IfCondition(load_controllers)

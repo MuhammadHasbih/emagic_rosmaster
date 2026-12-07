@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <robot xmlns:xacro="http://wiki.ros.org/xacro">
 
-    <xacro:macro name="emagic_rosmaster_ros2_control" params="prefix use_gazebo">
+    <xacro:macro name="emagic_rosmaster_ros2_control" params="prefix use_gazebo front_drive_wheels:=true">
         <ros2_control name="RobotSystem" type="system">
             <hardware>
                 <xacro:if value="${use_gazebo}">
@@ -9,6 +9,7 @@
                 </xacro:if>
             </hardware>
 
+            <xacro:if value="${front_drive_wheels}">
             <joint name="${prefix}front_left_wheel_joint">
               <command_interface name="velocity">
                   <param name="min">-50.0</param>
@@ -26,6 +27,7 @@
               <state_interface name="position"/>
               <state_interface name="velocity"/>
           </joint>
+          </xacro:if>
 
           <joint name="${prefix}back_left_wheel_joint">
               <command_interface name="velocity">

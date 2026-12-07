@@ -90,7 +90,7 @@ def generate_launch_description():
     """
     # Define filenames
     urdf_package = 'emagic_rosmaster_description'
-    urdf_filename = 'rosmaster_x3.urdf.xacro'
+    urdf_filename = [LaunchConfiguration('robot_name'), '.urdf.xacro']
     rviz_config_filename = 'emagic_rosmaster_description.rviz'
 
     # Set paths to important files

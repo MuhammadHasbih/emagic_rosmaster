@@ -17,8 +17,9 @@ from launch import LaunchDescription
 import os
 from ament_index_python.packages import get_package_share_directory
 
-from launch.actions import RegisterEventHandler, TimerAction
+from launch.actions import DeclareLaunchArgument, RegisterEventHandler, TimerAction
 from launch.event_handlers import OnProcessExit
+from launch.substitutions import EqualsSubstitution, IfElseSubstitution, LaunchConfiguration, PathJoinSubstitution
 from launch_ros.actions import Node
 
 
@@ -34,14 +35,18 @@ def generate_launch_description():
 
     # The controllers read their settings from this file. We hand it to each
     # spawner directly, because the controllers do not pick it up on their own.
-    controllers_file = os.path.join(
+    robot_name = LaunchConfiguration('robot_name')
+    controllers_file = PathJoinSubstitution([
         get_package_share_directory('emagic_rosmaster_description'),
-        'config', 'rosmaster_x3', 'ros2_controllers.yaml')
+        'config', robot_name, 'ros2_controllers.yaml'])
+    drive_controller = IfElseSubstitution(
+        EqualsSubstitution(robot_name, 'rosmaster_e'),
+        'diff_drive_controller', 'mecanum_drive_controller')
     # Start mecanum drive controller
     start_mecanum_drive_controller_cmd = Node(
         package='controller_manager',
         executable='spawner',
-        arguments=['mecanum_drive_controller', '--param-file', controllers_file],
+        arguments=[drive_controller, '--param-file', controllers_file],
         output='screen'
     )
 
@@ -67,6 +72,7 @@ def generate_launch_description():
 
     # Create and populate the launch description
     ld = LaunchDescription()
+    ld.add_action(DeclareLaunchArgument('robot_name', default_value='rosmaster_x3'))
 
     # Add the actions to the launch description in sequence
     ld.add_action(delayed_start)

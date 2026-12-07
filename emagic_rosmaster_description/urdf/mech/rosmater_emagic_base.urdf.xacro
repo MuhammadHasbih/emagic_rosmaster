@@ -2,19 +2,14 @@
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro"> <!-- Tag utama deskripsi robot ROS dengan dukungan fitur makro Xacro -->
 
   <!-- === DEKLARASI PROPERTI DIMENSI & MASSA BADAN ROBOT === -->
-  <xacro:property name="total_width" value="0.37" />     <!-- Y Lebar total keseluruhan robot termasuk roda (19,94 cm) -->
-  <xacro:property name="wheel_width" value="0.028" />      <!-- Lebar satu buah roda (3,04 cm) -->
-  <xacro:property name="wheel_radius" value="0.034" />     <!-- Jari-jari roda (3,25 cm) -->
-  <xacro:property name="total_height" value="0.55" />    <!-- Z Tinggi total keseluruhan robot dari lantai ke puncak (26,225 cm) -->
-  <xacro:property name="base_length" value="0.3" />       <!-- X Panjang fisik total sasis/badan robot (30 cm) -->
-  <xacro:property name="centered_length" value="0.238" />   <!-- Panjang bagian simetris/tengah sasis untuk acuan titik pusat (23,8 cm) -->
-  
-  <!-- Perhitungan otomatis dimensi kotak tabrakan (collision box) dan titik pusatnya -->
-  <xacro:property name="base_x_offset" value="${(centered_length - base_length) / 2}" /> <!-- Pergeseran titik tengah sasis pada sumbu X (-0,031 m / mundur 3,1 cm) -->
-  <xacro:property name="base_size_x" value="${base_length}" />                           <!-- Panjang kotak sasis pada sumbu X (0,300 m) -->
-  <xacro:property name="base_size_y" value="${total_width - (2 * wheel_width)}" />       <!-- Lebar badan sasis murni tanpa dikurangi lebar kedua roda (0,1386 m) -->
-  <xacro:property name="base_size_z" value="${total_height - (2 * wheel_width)}" />     <!-- Tinggi badan sasis dikurangi diameter roda (0,19725 m) -->
-  <xacro:property name="base_mass" value="20.0" />                                        <!-- Massa total badan utama robot dalam kilogram (4,6 kg) -->
+  <xacro:property name="wheel_radius" value="0.034"/>
+  <xacro:property name="base_size_x" value="0.300"/>
+  <xacro:property name="base_size_y" value="0.310"/>
+  <xacro:property name="base_size_z" value="0.550"/>
+  <!-- The lowest point of the STL casters is 5.516 mm above the CAD origin. -->
+  <xacro:property name="body_mesh_z" value="${-2 * wheel_radius - 0.005516}"/>
+  <xacro:property name="base_z_offset" value="${body_mesh_z + 0.030 + base_size_z / 2}"/>
+  <xacro:property name="base_mass" value="20.0"/>
 
   <!-- === DEFINISI MAKRO BADAN UTAMA ROSMASTER X3 === -->
   <xacro:macro name="rosmaster_emagic_base" params="prefix"> <!-- Makro dengan parameter 'prefix' untuk penamaan unik jika ada multi-robot -->
@@ -29,12 +24,13 @@
       <visual>
           <geometry>
               <!-- Memuat file desain 3D (.STL) sasis Rosmaster X3 dari direktori package -->
-              <mesh filename="file://$(find emagic_rosmaster_description)/meshes/rosmaster_x3/visual/base.stl"/>
+              <mesh filename="file://$(find emagic_rosmaster_description)/meshes/rosmaster_x3/visual/base.stl"
+                    scale="0.001 0.001 0.001"/>
           </geometry>
           <material name="green"> <!-- Mendefinisikan warna hijau untuk sasis -->
             <color rgba="0 0.7 0 1"/> <!-- Kode warna RGBA: Hijau terang (Green = 0.7) tanpa transparansi (Alpha = 1) -->
           </material>
-          <origin xyz="0 0 0" rpy="0 0 0"/> <!-- Titik pusat model 3D berada tepat di titik asal base_link -->
+          <origin xyz="0 -0.050 ${body_mesh_z}" rpy="0 0 ${pi / 2}"/>
       </visual>
 
       <!-- Bagian Collision (Bentuk kotak sederhana untuk deteksi tabrakan di simulasi) -->
@@ -44,13 +40,13 @@
               <box size="${base_size_x} ${base_size_y} ${base_size_z}"/>
           </geometry>
           <!-- Menempatkan posisi kotak tabrakan agar sejajar dengan bentuk asli file .STL -->
-          <origin xyz="${base_x_offset} 0 ${base_size_z/2 + wheel_radius/4}" rpy="0 0 0"/>
+          <origin xyz="0 0 ${base_z_offset}" rpy="0 0 0"/>
       </collision>
 
       <!-- Bagian Inertial (Properti massa dan distribusi beban untuk simulasi fisika) -->
       <inertial>
           <!-- Titik pusat gravitasi (Center of Mass) disamakan dengan titik tengah kotak collision -->
-          <origin xyz="${base_x_offset} 0 ${base_size_z/2 + wheel_radius/4}" rpy="0 0 0"/>
+          <origin xyz="0 0 ${base_z_offset}" rpy="0 0 0"/>
           <mass value="${base_mass}"/> <!-- Mengambil nilai massa sasis (4,6 kg) -->
           <!-- Rumus matriks momen inersia standar untuk benda berbentuk balok/kotak pejal -->
           <inertia
